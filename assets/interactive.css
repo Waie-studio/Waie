@@ -724,10 +724,10 @@ header, section, footer, .container {
 .lightbox-arrow-prev { left: 24px; }
 .lightbox-arrow-next { right: 24px; }
 
-/* SCROLL REVEAL UTILITY */
+/* SCROLL REVEAL UTILITY (visible by default for crawlers & accessibility) */
 .reveal-on-scroll {
-  opacity: 0;
-  transform: translateY(28px);
+  opacity: 1;
+  transform: translateY(0);
   transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
 }
