@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <rect width="180" height="180" rx="40" fill="#FAF6EE"/>
+  <rect x="4" y="4" width="172" height="172" rx="36" fill="none" stroke="#E3D7C4" stroke-width="3"/>
+  <g transform="translate(0, 22)">
+    <!-- Deksel -->
+    <path d="M24 58 C24 30, 56 22, 90 22 C124 22, 156 30, 156 58 Z" fill="#7E8646" stroke="#231F1D" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M46 58 C46 36, 66 27, 90 27 C114 27, 134 36, 134 58 Z" fill="#C26343" stroke="#231F1D" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Kist basis -->
+    <rect x="24" y="58" width="132" height="56" rx="8" fill="#7E8646" stroke="#231F1D" stroke-width="5"/>
+    <!-- Linker terracotta paneel -->
+    <rect x="42" y="68" width="34" height="36" rx="4" fill="#C26343" stroke="#231F1D" stroke-width="4.6"/>
+    <!-- Steel vergrootglas -->
+    <line x1="136" y1="91" x2="162" y2="117" stroke="#231F1D" stroke-width="13" stroke-linecap="round"/>
+    <line x1="136" y1="91" x2="162" y2="117" stroke="#7E8646" stroke-width="7" stroke-linecap="round"/>
+    <!-- Vergrootglas ring -->
+    <circle cx="116" cy="72" r="27" fill="#E7B45A" stroke="#231F1D" stroke-width="5"/>
+    <circle cx="116" cy="72" r="19" fill="#FAF6EE" stroke="#231F1D" stroke-width="3.8"/>
+    <!-- Sleutelgat -->
+    <circle cx="116" cy="68.5" r="4.4" fill="#231F1D"/>
+    <path d="M113.2 71.5 L118.8 71.5 L120.4 81 L111.6 81 Z" fill="#231F1D"/>
+  </g>
+</svg>
