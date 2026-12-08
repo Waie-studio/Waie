@@ -1,5 +1,5 @@
 /* ==========================================================================
-   WAIE PLATFORM • INTERACTIVE PORTFOLIO FILTER, MOBILE MENU & PROJECT INTAKE
+   WAIE PLATFORM • INTERACTIVE PORTFOLIO FILTER, MOBILE MENU & ACTIVE CONTACT API
    ========================================================================== */
 (function () {
   'use strict';
@@ -60,7 +60,7 @@
     });
   });
 
-  // 4. Interactive Project Intake Chip Groups & Submission
+  // 4. Interactive Project Intake Chip Groups
   document.querySelectorAll('[data-chip-group]').forEach(function (group) {
     const multi = group.getAttribute('data-chip-multi') === 'true';
     group.querySelectorAll('.pf-choice-chip').forEach(function (chip) {
@@ -77,8 +77,9 @@
     });
   });
 
-  function getSelectedChips(groupName) {
-    const group = document.querySelector('[data-chip-group="' + groupName + '"]');
+  function getSelectedChips(root, groupName) {
+    const group = root.querySelector('[data-chip-group="' + groupName + '"]') ||
+                  document.querySelector('[data-chip-group="' + groupName + '"]');
     if (!group) return '';
     const vals = [];
     group.querySelectorAll('.pf-choice-chip.is-selected').forEach(function (c) {
@@ -87,76 +88,110 @@
     return vals.join(', ');
   }
 
-  const intakeForm = document.getElementById('pf-intake-form');
-  const intakeResult = document.getElementById('pf-intake-result');
-  let latestSummary = '';
-
-  if (intakeForm) {
-    intakeForm.addEventListener('submit', function (e) {
+  // 5. Active API Contact Form Submission -> POST /api/contact -> info@waie.be
+  const forms = document.querySelectorAll('#pf-intake-form, [data-waie-contact]');
+  forms.forEach(function (form) {
+    form.addEventListener('submit', async function (e) {
       e.preventDefault();
-      const projectType = getSelectedChips('type') || (isEN ? 'App / Game' : 'App / Game');
-      const audience = getSelectedChips('audience') || (isEN ? 'Not specified' : 'Niet opgegeven');
-      const platforms = getSelectedChips('platform') || 'iOS, Android & Web';
-      const name = (document.getElementById('pf-name-input') || {}).value || '';
-      const contact = (document.getElementById('pf-contact-input') || {}).value || '';
-      const idea = (document.getElementById('pf-idea-input') || {}).value || '';
 
-      const subject = isEN
-        ? 'WAIE Project Inquiry: ' + projectType + (name ? ' — ' + name : '')
-        : 'WAIE Projectaanvraag: ' + projectType + (name ? ' — ' + name : '');
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const resultBox = form.querySelector('.pf-intake-result') || document.getElementById('pf-intake-result');
+      const origBtnHtml = submitBtn ? submitBtn.innerHTML : '';
 
-      const lines = isEN
-        ? [
-            'Hello WAIE Team,',
-            '',
-            'I would like to submit a non-binding app/game project inquiry:',
-            '• What to build: ' + projectType,
-            '• For whom: ' + audience,
-            '• Target platforms: ' + platforms,
-            '• Name / Organization: ' + name,
-            '• Email / Phone: ' + contact,
-            '',
-            'Project idea / description:',
-            idea || '(Let us discuss the idea together)',
-            '',
-            'Sent via WAIE App & Game Platform (waie.be)'
-          ]
-        : [
-            'Hallo WAIE-team,',
-            '',
-            'Ik wil graag vrijblijvend een idee / projectaanvraag bespreken:',
-            '• Wat ik wil laten maken: ' + projectType,
-            '• Voor wie / organisatie: ' + audience,
-            '• Gewenste platformen: ' + platforms,
-            '• Naam: ' + name,
-            '• E-mail of telefoon: ' + contact,
-            '',
-            'Omschrijving van mijn idee:',
-            idea || '(Ik licht mijn idee graag kort toe)',
-            '',
-            'Verzonden via het WAIE App- & Game-Platform (waie.be)'
-          ];
+      const nameEl = form.querySelector('[name="name"], #pf-name-input');
+      const contactEl = form.querySelector('[name="contact"], #pf-contact-input');
+      const ideaEl = form.querySelector('[name="idea"], #pf-idea-input');
+      const honeypotEl = form.querySelector('[name="website_url"]');
 
-      latestSummary = lines.join('\n');
-      const mailtoUrl = 'mailto:info@waie.be?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(latestSummary);
+      const name = nameEl ? nameEl.value.trim() : '';
+      const contact = contactEl ? contactEl.value.trim() : '';
+      const idea = ideaEl ? ideaEl.value.trim() : '';
+      const website_url = honeypotEl ? honeypotEl.value : '';
 
-      if (intakeResult) {
-        intakeResult.classList.add('is-visible');
-        intakeResult.innerHTML = isEN
-          ? '<strong>✅ Your project brief is ready!</strong> Your email app is opening with everything pre-filled for <a href="' + mailtoUrl + '" style="text-decoration:underline;font-weight:800;">info@waie.be</a>. Prefer copying your brief? <button type="button" id="pf-copy-brief" style="margin-left:6px;background:#064E3B;color:#fff;border:none;padding:5px 11px;border-radius:8px;font-weight:800;cursor:pointer;">Copy Brief</button>'
-          : '<strong>✅ Je projectaanvraag staat klaar!</strong> Je mailprogramma opent nu met jouw ingevulde voorstel naar <a href="' + mailtoUrl + '" style="text-decoration:underline;font-weight:800;">info@waie.be</a>. Geen mailprogramma? <button type="button" id="pf-copy-brief" style="margin-left:6px;background:#064E3B;color:#fff;border:none;padding:5px 11px;border-radius:8px;font-weight:800;cursor:pointer;">Kopieer Aanvraag</button>';
+      const projectType = form.getAttribute('data-default-type') ||
+        getSelectedChips(form, 'type') ||
+        (isEN ? 'Project Inquiry' : 'Projectaanvraag');
+      const audience = getSelectedChips(form, 'audience') || (isEN ? 'Direct form' : 'Direct formulier');
+      const platforms = getSelectedChips(form, 'platform') || 'iOS, Android & Web';
 
-        const copyBtn = document.getElementById('pf-copy-brief');
-        if (copyBtn && navigator.clipboard) {
-          copyBtn.addEventListener('click', function () {
-            navigator.clipboard.writeText(latestSummary).then(function () {
-              copyBtn.textContent = isEN ? 'Copied ✓' : 'Gekopieerd ✓';
-            });
-          });
-        }
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.style.opacity = '0.75';
+        submitBtn.innerHTML = isEN ? '⏳ Sending message...' : '⏳ Bezig met versturen...';
       }
 
-      window.location.href = mailtoUrl;
+      if (resultBox) {
+        resultBox.classList.remove('is-visible');
+        resultBox.style.background = '';
+        resultBox.style.borderColor = '';
+        resultBox.style.color = '';
+      }
+
+      try {
+        const apiUrl = window.location.protocol === 'file:'
+          ? 'https://waie.be/api/contact'
+          : '/api/contact';
+
+        const response = await fetch(apiUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: name,
+            contact: contact,
+            idea: idea,
+            projectType: projectType,
+            audience: audience,
+            platforms: platforms,
+            sourcePage: window.location.hostname + window.location.pathname,
+            lang: isEN ? 'en' : 'nl',
+            website_url: website_url
+          })
+        });
+
+        const data = await response.json().catch(function () { return {}; });
+
+        if (response.ok && data.ok) {
+          if (resultBox) {
+            resultBox.classList.add('is-visible');
+            resultBox.innerHTML = isEN
+              ? '<strong>✅ Message sent to info@waie.be!</strong> Thank you, ' + name.replace(/</g, '&lt;') + '. We have received your inquiry and will get back to you within 24 hours on business days.'
+              : '<strong>✅ Bericht verstuurd naar info@waie.be!</strong> Bedankt, ' + name.replace(/</g, '&lt;') + '. We hebben je aanvraag goed ontvangen en reageren gewoonlijk binnen 24 uur op werkdagen.';
+          }
+          if (nameEl) nameEl.value = '';
+          if (contactEl) contactEl.value = '';
+          if (ideaEl) ideaEl.value = '';
+        } else {
+          throw new Error(data.error || 'Send failed');
+        }
+      } catch (err) {
+        const fallbackSubject = (isEN ? 'WAIE Inquiry: ' : 'WAIE Aanvraag: ') + projectType + (name ? ' — ' + name : '');
+        const fallbackBody = [
+          (isEN ? 'Name: ' : 'Naam: ') + name,
+          'Contact: ' + contact,
+          'Type: ' + projectType,
+          (isEN ? 'Audience: ' : 'Doelgroep: ') + audience,
+          (isEN ? 'Platforms: ' : 'Platformen: ') + platforms,
+          '',
+          idea
+        ].join('\n');
+        const mailtoUrl = 'mailto:info@waie.be?subject=' + encodeURIComponent(fallbackSubject) + '&body=' + encodeURIComponent(fallbackBody);
+
+        if (resultBox) {
+          resultBox.classList.add('is-visible');
+          resultBox.style.background = '#FEF3C7';
+          resultBox.style.borderColor = '#F59E0B';
+          resultBox.style.color = '#78350F';
+          resultBox.innerHTML = isEN
+            ? '<strong>⚠️ Direct delivery could not complete right now.</strong> Click here to send your pre-filled message directly to <a href="' + mailtoUrl + '" style="text-decoration:underline;font-weight:800;">info@waie.be</a>.'
+            : '<strong>⚠️ Direct verzenden kon nu niet worden afgerond.</strong> Klik hier om je ingevulde bericht meteen te versturen naar <a href="' + mailtoUrl + '" style="text-decoration:underline;font-weight:800;">info@waie.be</a>.';
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.style.opacity = '1';
+          submitBtn.innerHTML = origBtnHtml;
+        }
+      }
     });
-  }
+  });
 })();
