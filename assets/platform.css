@@ -39,6 +39,8 @@
 
 html {
   scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 body.waie-platform {
@@ -46,7 +48,8 @@ body.waie-platform {
   color: var(--pf-text);
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   line-height: 1.6;
-  overflow-x: hidden;
+  max-width: 100%;
+  overflow-x: clip;
   background-image:
     radial-gradient(circle at 12% 8%, rgba(79, 70, 229, 0.07) 0%, transparent 38%),
     radial-gradient(circle at 88% 16%, rgba(16, 185, 129, 0.07) 0%, transparent 38%),
@@ -1140,15 +1143,71 @@ a {
   color: var(--pf-text);
 }
 
+.pf-hero-grid > *,
+.pf-project-card > *,
+.pf-intake-wrap > *,
+.pf-company-card > *,
+.pf-afford-box > * {
+  min-width: 0;
+}
+
+.pf-nav-drawer-cta {
+  display: none !important;
+}
+
 /* RESPONSIVE BREAKPOINTS */
-@media (max-width: 1024px) {
+@media (max-width: 1060px) {
   .pf-services-grid,
   .pf-steps-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .pf-afford-box {
     grid-template-columns: 1fr;
     padding: 28px;
+  }
+
+  .pf-menu-toggle {
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+
+  .pf-nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: #FFFFFF;
+    border-bottom: 1.5px solid var(--pf-border);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 16px 24px 22px;
+    gap: 4px;
+    box-shadow: var(--pf-shadow-lg);
+    z-index: 120;
+  }
+
+  .pf-nav-links.is-open {
+    display: flex;
+  }
+
+  .pf-nav-links a {
+    padding: 11px 4px;
+    font-size: 15px;
+    border-bottom: 1px solid var(--pf-surface-alt);
+  }
+
+  .pf-nav-links a:last-child {
+    border-bottom: none;
+  }
+
+  .pf-nav-drawer-cta {
+    display: inline-flex !important;
+    margin-top: 10px;
+    width: 100%;
+    justify-content: center;
+    color: #FFFFFF !important;
   }
 }
 
@@ -1168,36 +1227,388 @@ a {
     padding: 26px 22px;
   }
 
-  .pf-menu-toggle {
-    display: inline-flex;
-  }
-
-  .pf-nav-links {
-    display: none;
-    position: absolute;
-    top: 76px;
-    left: 0;
-    right: 0;
-    background: #FFFFFF;
-    border-bottom: 1.5px solid var(--pf-border);
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 18px 24px;
-    gap: 14px;
-    box-shadow: var(--pf-shadow-md);
-  }
-
-  .pf-nav-links.is-open {
-    display: flex;
+  .pf-input,
+  .pf-textarea {
+    font-size: 16px;
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
+  .pf-container {
+    padding: 0 16px;
+  }
+
+  .pf-nav-bar {
+    height: 64px;
+    gap: 8px;
+  }
+
+  .pf-nav-links {
+    top: 64px;
+    padding: 14px 16px 20px;
+  }
+
+  .pf-brand img {
+    height: 25px;
+  }
+
+  .pf-brand-tag {
+    display: none;
+  }
+
+  .pf-nav-actions {
+    gap: 8px;
+  }
+
+  .pf-nav-actions > .pf-btn-primary {
+    display: none;
+  }
+
+  .pf-lang-pill {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .pf-menu-toggle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .pf-hero {
+    padding: 28px 0 40px;
+  }
+
+  .pf-hero-grid {
+    gap: 26px;
+  }
+
+  .pf-eyebrow {
+    font-size: 10.5px;
+    padding: 6px 11px;
+    border-radius: 14px;
+    line-height: 1.35;
+    max-width: 100%;
+    margin-bottom: 14px;
+  }
+
+  .pf-dot-live {
+    flex-shrink: 0;
+  }
+
+  .pf-hero h1 {
+    font-size: clamp(28px, 8vw, 36px);
+    letter-spacing: -0.8px;
+    line-height: 1.12;
+    margin-bottom: 14px;
+  }
+
+  .pf-hero-lead {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .pf-hero-ctas {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+
+  .pf-hero-ctas .pf-btn {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+    padding: 14px 18px;
+  }
+
   .pf-services-grid,
   .pf-steps-grid,
   .pf-trust-grid,
   .pf-proj-features,
   .pf-input-row {
     grid-template-columns: 1fr;
+  }
+
+  .pf-stack-panel {
+    padding: 18px 15px;
+    border-radius: 22px;
+  }
+
+  .pf-stack-header {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .pf-stack-item {
+    padding: 11px 12px;
+    gap: 11px;
+  }
+
+  .pf-stack-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+  }
+
+  .pf-stack-name {
+    font-size: 15.5px;
+  }
+
+  .pf-stack-desc {
+    font-size: 12px;
+  }
+
+  .pf-stack-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px 14px;
+  }
+
+  .pf-section {
+    padding: 46px 0;
+  }
+
+  .pf-section-head {
+    margin-bottom: 26px;
+  }
+
+  .pf-h2 {
+    font-size: clamp(23px, 6.6vw, 30px);
+  }
+
+  .pf-lead {
+    font-size: 15px;
+  }
+
+  .pf-service-card,
+  .pf-step-card {
+    padding: 22px 18px;
+    border-radius: 20px;
+  }
+
+  .pf-afford-box {
+    padding: 22px 18px;
+    border-radius: 22px;
+    gap: 18px;
+    margin-top: 24px;
+  }
+
+  .pf-afford-box h3 {
+    font-size: 21px;
+  }
+
+  .pf-afford-point {
+    padding: 15px;
+  }
+
+  .pf-filter-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 22px;
+  }
+
+  .pf-filter-btn {
+    padding: 9px 10px;
+    font-size: 12.5px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .pf-showcase-stack {
+    gap: 22px;
+  }
+
+  .pf-project-card {
+    padding: 22px 16px;
+    border-radius: 22px;
+    gap: 22px;
+  }
+
+  .pf-proj-badge {
+    font-size: 10px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    line-height: 1.35;
+    max-width: 100%;
+  }
+
+  .pf-proj-head {
+    gap: 12px;
+  }
+
+  .pf-proj-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+  }
+
+  .pf-proj-title {
+    font-size: 26px;
+  }
+
+  .pf-proj-sub {
+    font-size: 13px;
+  }
+
+  .pf-proj-desc {
+    font-size: 14.5px;
+    margin-bottom: 18px;
+  }
+
+  .pf-proj-actions {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .pf-proj-actions .pf-btn {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+    padding: 12px 16px;
+  }
+
+  .pf-glintz-phones {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .pf-phone-frame {
+    padding: 5px;
+    border-radius: 16px;
+  }
+
+  .pf-phone-frame img {
+    border-radius: 12px;
+  }
+
+  .pf-phone-caption {
+    font-size: 10.5px;
+    padding: 5px 2px 2px;
+  }
+
+  /* Kromatik Live Puzzle Stage on Mobile */
+  .kromatik-stage-card {
+    padding: 12px !important;
+    border-radius: 20px !important;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .kromatik-stage-header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 10px !important;
+    text-align: center;
+  }
+
+  .kromatik-legend-bar {
+    gap: 8px !important;
+    font-size: 11px !important;
+    padding: 6px 8px !important;
+  }
+
+  .kromatik-board-wrap {
+    padding: 8px !important;
+    max-width: 280px !important;
+  }
+
+  .kromatik-tray-bar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px !important;
+    padding: 10px !important;
+  }
+
+  .kromatik-gem-btn {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .pf-catalog-cta-card {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 22px 18px !important;
+  }
+
+  .pf-catalog-cta-card > div {
+    min-width: 0 !important;
+  }
+
+  .pf-catalog-cta-card .pf-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .pf-intake-wrap {
+    padding: 22px 16px;
+    border-radius: 22px;
+    gap: 24px;
+  }
+
+  .pf-intake-promise {
+    padding: 16px;
+    margin-top: 16px;
+  }
+
+  .pf-chip-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .pf-choice-chip {
+    width: 100%;
+    text-align: center;
+    padding: 10px 8px;
+    font-size: 12.5px;
+    line-height: 1.25;
+  }
+
+  .pf-company-card {
+    padding: 22px 16px;
+    border-radius: 22px;
+    gap: 22px;
+  }
+
+  .pf-legal-table,
+  .pf-legal-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .pf-legal-table tr {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 0;
+  }
+
+  .pf-legal-table td,
+  .pf-legal-table td.pf-lbl,
+  .pf-legal-table td.pf-val {
+    display: block;
+    width: 100% !important;
+    padding: 2px 0;
+    word-break: break-word;
+  }
+
+  .pf-contact-box {
+    padding: 20px 18px;
+  }
+
+  .pf-footer {
+    padding: 28px 0;
+  }
+
+  .pf-footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .pf-footer-links {
+    gap: 12px 16px;
   }
 }
