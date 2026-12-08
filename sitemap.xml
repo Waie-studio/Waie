@@ -97,40 +97,8 @@
   </url>
   <url>
     <loc>https://waie.be/service-agreement.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://waie.be/plinkzy.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://waie.be/plinkzy.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://waie.be/en/plinkzy.html"/>
-  </url>
-  <url>
-    <loc>https://waie.be/en/plinkzy.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://waie.be/plinkzy.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://waie.be/en/plinkzy.html"/>
-  </url>
-  <url>
-    <loc>https://waie.be/gutzy.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://waie.be/gutzy.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://waie.be/en/gutzy.html"/>
-  </url>
-  <url>
-    <loc>https://waie.be/en/gutzy.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://waie.be/gutzy.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://waie.be/en/gutzy.html"/>
   </url>
 </urlset>
