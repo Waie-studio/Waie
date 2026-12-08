@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glintz • AI Kringloop-, Rommelmarkt- &amp; Vondstenscanner • WAIE Platform</title>
+  <meta name="description" content="Glintz is de slimme mobiele AI-app van WAIE (CLOUDY MOON) die kringloopplanken en rommelmarktvondsten scant, hun doorverkoopwaarde schat en in 1 tik je advertentie schrijft.">
+  <link rel="canonical" href="https://waie.be/glintz.html">
+  <link rel="alternate" hreflang="nl" href="https://waie.be/glintz.html">
+  <link rel="alternate" hreflang="en" href="https://waie.be/en/glintz.html">
+  <link rel="alternate" hreflang="x-default" href="https://waie.be/glintz.html">
+  <link rel="icon" type="image/png" href="assets/glintz_icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://waie.be/glintz.html">
+  <meta property="og:title" content="Glintz • Scan kringloopplanken &amp; ontdek wat een vondst écht waard is">
+  <meta property="og:description" content="Fotografeer één voorwerp of een hele plank in de Kringwinkel of op de rommelmarkt. Spot direct verborgen parels, waardeschattingen en 1-tik verkoopteksten.">
+  <meta property="og:image" content="https://waie.be/assets/glintz_feature.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/interactive.css">
+  <link rel="stylesheet" href="assets/platform.css">
+  <style>
+    body.glintz-page {
+      background: #FAF5EB;
+      color: #2C221E;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .gz-hero {
+      padding: 52px 0 44px;
+      text-align: center;
+    }
+    .gz-icon {
+      width: 112px;
+      height: 112px;
+      border-radius: 26px;
+      box-shadow: 0 20px 44px rgba(16, 55, 52, 0.22);
+      border: 2px solid #E5D9C3;
+      margin-bottom: 18px;
+    }
+    .gz-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(38px, 5vw, 56px);
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: #103734;
+      margin-bottom: 10px;
+    }
+    .gz-sub {
+      font-size: 18.5px;
+      color: #5C4E46;
+      max-width: 740px;
+      margin: 0 auto 24px;
+      line-height: 1.6;
+    }
+    .gz-screens {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin: 38px 0 56px;
+    }
+    .gz-screen-card {
+      background: #FFFFFF;
+      border: 2px solid #E5D9C3;
+      border-radius: 24px;
+      padding: 8px;
+      box-shadow: 0 16px 36px rgba(44, 34, 30, 0.1);
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+    .gz-screen-card:hover {
+      transform: translateY(-6px);
+    }
+    .gz-screen-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 17px;
+      display: block;
+    }
+    .gz-screen-cap {
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 9px 4px 4px;
+      color: #103734;
+    }
+    .gz-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-bottom: 56px;
+    }
+    .gz-card {
+      background: #FFFFFF;
+      border: 1.5px solid #E5D9C3;
+      border-radius: 24px;
+      padding: 28px 24px;
+      text-align: left;
+    }
+    .gz-card h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 21px;
+      margin: 10px 0 8px;
+      color: #103734;
+    }
+    .gz-card p {
+      font-size: 14.5px;
+      color: #5C4E46;
+      line-height: 1.6;
+    }
+    .gz-platform-banner {
+      background: linear-gradient(135deg, #103734 0%, #0F172A 100%);
+      color: #FFFFFF;
+      border-radius: 28px;
+      padding: 38px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-bottom: 64px;
+    }
+    @media (max-width: 900px) {
+      .gz-screens { grid-template-columns: repeat(2, 1fr); }
+      .gz-grid-3 { grid-template-columns: 1fr; }
+      .gz-platform-banner { padding: 28px 24px; }
+    }
+    @media (max-width: 520px) {
+      .gz-screens { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body class="glintz-page">
+  <header class="pf-header" style="background:rgba(250,245,235,0.92);border-bottom-color:#E5D9C3;">
+    <div class="pf-container pf-nav-bar">
+      <a href="/" class="pf-brand">
+        <img src="assets/waie_logo.png" alt="WAIE">
+        <span class="pf-brand-tag">WAIE Original App</span>
+      </a>
+      <div class="pf-nav-actions">
+        <a href="/" style="font-size:13.5px;font-weight:800;color:#5C4E46;margin-right:8px;">← WAIE Platform</a>
+        <a href="/glintz/privacy.html" style="font-size:13.5px;font-weight:800;color:#5C4E46;margin-right:8px;">Privacy</a>
+        <a href="/glintz/voorwaarden.html" style="font-size:13.5px;font-weight:800;color:#5C4E46;margin-right:8px;">Voorwaarden</a>
+        <a href="/en/glintz.html" class="pf-lang-pill">🇬🇧 EN</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pf-container">
+    <section class="gz-hero">
+      <img src="assets/glintz_icon.png" alt="Glintz App Icoon" class="gz-icon">
+      <div>
+        <span style="display:inline-block;background:#103734;color:#FCD34D;font-size:11.5px;font-weight:800;padding:5px 14px;border-radius:999px;letter-spacing:0.6px;margin-bottom:14px;">
+          🔍 MOBIELE AI-APP VAN WAIE • ANDROID &amp; IOS
+        </span>
+      </div>
+      <h1 class="gz-title">Glintz</h1>
+      <p class="gz-sub">
+        <strong>Glintz ziet wat jij mist in de Kringwinkel en op de rommelmarkt.</strong> Fotografeer één voorwerp of een volledige plank: de AI wijst meteen de verborgen pareltjes aan, berekent de doorverkoopwaarde en schrijft in 1 tik je verkooptekst.
+      </p>
+
+      <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+        <a href="mailto:info@waie.be?subject=Glintz%20Toegang%20%2F%20Lancering" class="pf-btn pf-btn-dark" style="background:#C65D3B;">
+          ✉️ Meld je aan voor Glintz Toegang
+        </a>
+        <a href="/glintz/privacy.html" class="pf-btn pf-btn-outline" style="border-color:#E5D9C3;">
+          🔒 Privacybeleid &amp; 0% Reclame
+        </a>
+        <a href="/glintz/voorwaarden.html" class="pf-btn pf-btn-outline" style="border-color:#E5D9C3;">
+          📜 Voorwaarden &amp; AI-Disclaimer
+        </a>
+      </div>
+
+      <!-- 4 Echte Telefoon-Screenshots -->
+      <div class="gz-screens">
+        <div class="gz-screen-card">
+          <img src="assets/screenshots/glintz_01_intro.png" alt="Glintz Introductie">
+          <div class="gz-screen-cap">✨ Spot Verborgen Parels</div>
+        </div>
+        <div class="gz-screen-card">
+          <img src="assets/screenshots/glintz_02_home.png" alt="Glintz Startscherm">
+          <div class="gz-screen-cap">📸 Scan Item of Hele Plank</div>
+        </div>
+        <div class="gz-screen-card">
+          <img src="assets/screenshots/glintz_03_scan.png" alt="Glintz Gevonden Parels & Waarde">
+          <div class="gz-screen-cap">💎 Waarde &amp; Max. Koopprijs</div>
+        </div>
+        <div class="gz-screen-card">
+          <img src="assets/screenshots/glintz_04_vault.png" alt="Glintz Mijn Schatten Kluis">
+          <div class="gz-screen-cap">🏷️ Mijn Schatten &amp; Winst</div>
+        </div>
+      </div>
+
+      <div class="gz-grid-3">
+        <div class="gz-card">
+          <div style="font-size:28px;">📸</div>
+          <h3>Scan Hele Kringloopplanken</h3>
+          <p>Fotografeer een compleet serviesrek of marktkraam. Glintz negeert doorsnee spullen en kadert direct de topvondsten in — inclusief veilige maximale aankoopprijs en echtheidschecks.</p>
+        </div>
+        <div class="gz-card">
+          <div style="font-size:28px;">🏷️</div>
+          <h3>Verkoop in 1 Tik</h3>
+          <p>Glintz schrijft je zoekertje, kopieert de tekst en opent direct je favoriete verkoop-app: Vinted, 2dehands, Marktplaats, eBay, Catawiki of Discogs.</p>
+        </div>
+        <div class="gz-card">
+          <div style="font-size:28px;">🛡️</div>
+          <h3>Eerlijk &amp; 0% Reclame</h3>
+          <p>Start met gratis scans (elke vrijdag aangevuld), zonder advertenties of dataverkoop. Veilige EU-opslag (Frankfurt) met directe verwijderknop in de app.</p>
+        </div>
+      </div>
+
+      <div class="gz-platform-banner">
+        <div style="text-align:left;max-width:640px;">
+          <span style="font-size:11.5px;font-weight:800;color:#FCD34D;text-transform:uppercase;letter-spacing:1px;">Gebouwd op het WAIE App- &amp; Game-Platform</span>
+          <h2 style="font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:900;margin:6px 0 8px;">Wil jij ook een slimme mobiele app of AI-tool laten maken?</h2>
+          <p style="font-size:14.5px;color:#CBD5E1;">Glintz is ontwikkeld door WAIE. Wij bouwen ook voor ondernemers, KMO's en particulieren betaalbare apps, platformen en games op maat.</p>
+        </div>
+        <a href="/#project-intake" class="pf-btn pf-btn-primary" style="background:#F59E0B;color:#0F172A !important;box-shadow:none;">
+          ✨ Start Jouw Project bij WAIE ➔
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pf-footer" style="background:#FFFFFF;border-top-color:#E5D9C3;">
+    <div class="pf-container pf-footer-inner">
+      <span><strong>Glintz</strong> (<code>com.schatzoeker.app</code>) is een officiële app van <strong>CLOUDY MOON (WAIE)</strong> • BTW <strong>BE 0713.744.509</strong> • D-U-N-S® <strong>371669910</strong></span>
+      <div class="pf-footer-links">
+        <a href="/">WAIE Platform</a>
+        <a href="/glintz/privacy.html">Privacy &amp; Account Wissen</a>
+        <a href="/glintz/voorwaarden.html">Voorwaarden &amp; AI-Disclaimer</a>
+        <a href="mailto:info@waie.be">info@waie.be</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

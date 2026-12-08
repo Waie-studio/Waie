@@ -1,56 +1,678 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>CLOUDY MOON (WAIE Studio) | Game &amp; App Studio • Kromatik &amp; Schatzoeker</title> <meta name="description" content="Official corporate website of CLOUDY MOON (CLOUDY MOON GCV, D-U-N-S 371669910, VAT BE 0713.744.509, Haaltert, Belgium), operating as WAIE Studio — independent Belgian developer of smart mobile apps and games including Schatzoeker and Kromatik."> <link rel="canonical" href="https://waie.be/en/"> <link rel="alternate" hreflang="nl" href="https://waie.be/"> <link rel="alternate" hreflang="en" href="https://waie.be/en/"> <link rel="alternate" hreflang="x-default" href="https://waie.be/"> <link rel="icon" type="image/svg+xml" href="../assets/waie_flat_symbol.svg"> <meta property="og:type" content="website"> <meta property="og:url" content="https://waie.be/en/"> <meta property="og:title" content="WAIE Studio | Mobile App &amp; Game Development • Kromatik &amp; Schatzoeker">
-<meta property="og:description" content="Independent Belgian studio crafting smart mobile apps, AI tools, and tactile puzzle games. Discover Schatzoeker (thrift &amp; flea market treasure scanner) and Kromatik."> <meta property="og:image" content="https://waie.be/assets/kromatik_banner.png"> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700;800;900&display=swap" rel="stylesheet"> <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"CLOUDY MOON","legalName":"CLOUDY MOON GCV","alternateName":"WAIE Studio","duns":"371669910","vatID":"BE0713744509","url":"https://www.cloudymoon.be","sameAs":["https://cloudymoon.be","https://waie.be"],"address":{"@type":"PostalAddress","streetAddress":"Rode Kruislaan 11","addressLocality":"Haaltert","postalCode":"9450","addressCountry":"BE"},"email":"info@waie.be","telephone":"+32486118398"}</script> <link rel="stylesheet" href="../assets/interactive.css"> <style>
-:root{--bg:#F8FAFC;--bg-card:#FFFFFF;--bg-card-subtle:#F1F5F9;--border:#E2E8F0;--border-dark:#0F172A;--text:#0F172A;--text-muted:#64748B;--primary:#4F46E5;--primary-hover:#4338CA;--accent-yellow:#FFD13B;--accent-pink:#FF6584;--accent-mint:#10B981;--shadow-sm:0 2px 8px rgba(15,23,42,0.04);--shadow-md:0 10px 30px rgba(15,23,42,0.06);--shadow-lg:0 20px 40px rgba(15,23,42,0.08)} *{box-sizing:border-box;margin:0;padding:0}
-body{background-color:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.6;overflow-x:hidden;background-image:radial-gradient(circle at 15% 10%,rgba(79,70,229,0.04) 0%,transparent 40%),radial-gradient(circle at 85% 65%,rgba(194,99,67,0.05) 0%,transparent 45%);background-attachment:fixed} a{color:inherit;text-decoration:none} .container{max-width:1140px;margin:0 auto;padding:0 24px} header{position:sticky;top:0;z-index:100;background:rgba(248,250,252,0.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
-.nav-wrapper{display:flex;justify-content:space-between;align-items:center;height:76px} .logo{display:flex;align-items:center;gap:12px;text-decoration:none} nav{display:flex;align-items:center;gap:24px} nav a{font-size:14.5px;font-weight:600;color:var(--text-muted);transition:color 0.2s ease} nav a:hover{color:var(--text)} .nav-btn{background:#0F172A;color:#FFFFFF !important;padding:10px 20px;border-radius:12px;font-weight:700 !important;font-size:13.5px !important;transition:transform 0.2s ease,background 0.2s ease} .nav-btn:hover{transform:translateY(-2px);background:#1E293B}
-.btn-primary{background:#0F172A;color:#FFFFFF;padding:14px 28px;border-radius:14px;font-weight:800;font-size:15px;box-shadow:0 4px 16px rgba(15,23,42,0.15);transition:transform 0.2s ease,background 0.2s ease;display:inline-flex;align-items:center;gap:8px} .btn-primary:hover{transform:translateY(-2px);background:#1E293B} .btn-secondary{background:#FFFFFF;border:1.5px solid var(--border);color:var(--text);padding:14px 28px;border-radius:14px;font-weight:700;font-size:15px;box-shadow:var(--shadow-sm);transition:background 0.2s ease,border-color 0.2s ease,transform 0.2s ease;display:inline-flex;align-items:center;gap:8px}
-.btn-secondary:hover{background:var(--bg-card-subtle);border-color:#CBD5E1;transform:translateY(-2px)} .section-title{font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:#4F46E5;margin-bottom:8px} .section-headline{font-size:34px;font-weight:900;letter-spacing:-0.5px;margin-bottom:32px;color:#0F172A} .featured-card{background:#FAF6EE;border:1.5px solid #E3D7C4;border-radius:28px;padding:44px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:40px;align-items:center;box-shadow:var(--shadow-lg);position:relative}
-.featured-badge{display:inline-flex;align-items:center;gap:6px;background:#EEF2FF;color:#4F46E5;padding:5px 12px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:0.8px;text-transform:uppercase;margin-bottom:16px;border:1px solid rgba(79,70,229,0.2)} .app-title-group{display:flex;align-items:center;gap:16px;margin-bottom:16px} .app-icon-img{width:72px;height:72px;border-radius:18px;box-shadow:0 8px 20px rgba(15,23,42,0.12);border:1px solid var(--border)} .app-heading{font-family:'Space Grotesk','Plus Jakarta Sans',sans-serif;font-weight:800;font-size:36px;color:#0F172A;letter-spacing:-0.5px;margin:0;line-height:1}
-.app-subtitle{font-size:14px;color:var(--text-muted);font-weight:700;margin-top:4px} .app-description{font-size:16px;color:#334155;line-height:1.65;margin-bottom:24px} .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px} .feature-item{display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:700;color:#0F172A;background:var(--bg-card-subtle);border:1px solid var(--border);padding:10px 14px;border-radius:12px}
-.screenshots-scroll{display:flex;gap:18px;overflow-x:auto;padding:10px 4px 24px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#CBD5E1 transparent;margin-top:28px} .screenshots-scroll::-webkit-scrollbar{height:8px} .screenshots-scroll::-webkit-scrollbar-thumb{background:#CBD5E1;border-radius:4px} .screenshot-card{flex:0 0 220px;scroll-snap-align:start;background:#FFFFFF;border-radius:20px;padding:6px;border:2px solid var(--border);box-shadow:var(--shadow-md);transition:transform 0.25s ease,border-color 0.25s ease;text-align:center} .screenshot-card:hover{transform:translateY(-6px);border-color:#0F172A}
-.screenshot-card img{width:100%;height:auto;border-radius:16px;display:block} .screenshot-caption{padding:8px 4px 4px;font-size:12px;font-weight:800;color:#0F172A} .pillars-section{padding:80px 0} .pillars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px} .pillar-card{background:#FFFFFF;border:1.5px solid var(--border);border-radius:22px;padding:34px 28px;box-shadow:var(--shadow-sm);transition:transform 0.2s ease,border-color 0.2s ease,box-shadow 0.2s ease} .pillar-card:hover{transform:translateY(-4px);border-color:#CBD5E1;box-shadow:var(--shadow-md)}
-.pillar-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:20px;background:var(--bg-card-subtle);border:1px solid var(--border)} .pillar-card h3{font-size:19px;font-weight:800;margin-bottom:10px;color:#0F172A} .pillar-card p{font-size:14.5px;color:var(--text-muted);line-height:1.6} .company-section{padding:60px 0 90px} .company-box{background:#FFFFFF;border:2px solid var(--border);border-radius:28px;padding:44px;box-shadow:var(--shadow-lg)} .company-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:40px}
-.company-info h3{font-size:24px;font-weight:900;margin-bottom:12px;color:#0F172A} .company-info p{font-size:15px;color:var(--text-muted);line-height:1.6;margin-bottom:24px} .legal-table{width:100%;border-collapse:collapse;font-size:14px} .legal-table tr{border-bottom:1px solid var(--border)} .legal-table tr:last-child{border-bottom:none} .legal-table td{padding:12px 0} .legal-table td.label{color:var(--text-muted);font-weight:600;width:40%} .legal-table td.value{color:#0F172A;font-weight:800}
-.contact-card{background:var(--bg-card-subtle);border:1.5px solid var(--border);border-radius:20px;padding:28px;display:flex;flex-direction:column;justify-content:center} .contact-card h4{font-size:17px;font-weight:800;margin-bottom:8px;color:#0F172A} .contact-card p{font-size:14px;color:var(--text-muted);margin-bottom:18px;line-height:1.5} .contact-email-link{display:inline-flex;align-items:center;gap:8px;color:#4F46E5;font-weight:800;font-size:16px}
-footer{border-top:1px solid var(--border);padding:40px 0;background:#FFFFFF;font-size:13.5px;color:var(--text-muted)} .footer-wrapper{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px} .footer-links{display:flex;gap:24px} .footer-links a{color:var(--text-muted);font-weight:600;transition:color 0.2s ease} .footer-links a:hover{color:var(--text)} @media (max-width:860px){.featured-card,.pillars-grid,.company-grid,.feature-grid{grid-template-columns:1fr}.featured-card{padding:28px}.nav-links{display:none}.screenshot-card{flex:0 0 190px}} </style> </head> <body> <header> <div class="container nav-wrapper"> <a href="/en/" class="logo" aria-label="WAIE Home">
-<img src="../assets/waie_logo.png" alt="WAIE" class="waie-logo-img"> </a> <nav class="nav-links"> <a href="#schatzoeker">Schatzoeker <span style="font-size:11px;background:#FDF1EC;color:#C26343;border:1px solid #E3D7C4;padding:2px 8px;border-radius:99px;font-weight:800;margin-left:3px;">New App</span></a> <a href="#kromatik">Kromatik</a> <a href="#kromatik-live">Play Live</a> <a href="#organization">About Us</a> <a href="/en/privacy.html">Privacy</a> <a href="/en/terms.html">Terms</a> <a href="/" class="lang-switch-btn" title="Schakel naar Nederlands"> <span class="lang-switch-flag">🇳🇱</span> <span class="lang-switch-code">NL</span> </a> <a href="mailto:info@waie.be" class="nav-btn">Get in Touch</a> </nav> </div> </header>
-<div style="background:#0F172A;color:#F8FAFC;font-size:12.5px;font-weight:700;padding:10px 0;border-bottom:1px solid #1E293B;">
-  <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-    <span>🏢 <strong>Official Corporate Website of CLOUDY MOON (CLOUDY MOON GCV)</strong> • Operating as <strong>WAIE Game &amp; App Studio</strong> (waie.be)</span>
-    <span style="color:#94A3B8;"><strong>D-U-N-S®: 371669910</strong> • <strong>VAT/KBO: BE 0713.744.509</strong> • Rode Kruislaan 11, 9450 Haaltert, Belgium</span>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WAIE Platform (CLOUDY MOON) | Affordable App &amp; Game Development for Everyone</title>
+  <meta name="description" content="WAIE is the Belgian hybrid app and game development platform by CLOUDY MOON (CLOUDY MOON GCV, D-U-N-S 371669910). Build your custom mobile app, web platform, or game affordably, or explore our flagship products Glintz, Veilingvinder.be, and Kromatik.">
+  <link rel="canonical" href="https://waie.be/en/">
+  <link rel="alternate" hreflang="nl" href="https://waie.be/">
+  <link rel="alternate" hreflang="en" href="https://waie.be/en/">
+  <link rel="alternate" hreflang="x-default" href="https://waie.be/">
+  <link rel="icon" type="image/svg+xml" href="../assets/waie_flat_symbol.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://waie.be/en/">
+  <meta property="og:title" content="WAIE | App &amp; Game Development Platform — Affordable for Everyone">
+  <meta property="og:description" content="We build custom mobile apps, web platforms, and games affordably for everyone — alongside our own hit products Glintz, Veilingvinder.be, and Kromatik.">
+  <meta property="og:image" content="https://waie.be/assets/glintz_feature.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CLOUDY MOON",
+    "legalName": "CLOUDY MOON GCV",
+    "alternateName": "WAIE App & Game Platform",
+    "duns": "371669910",
+    "vatID": "BE0713744509",
+    "url": "https://www.cloudymoon.be",
+    "sameAs": ["https://cloudymoon.be", "https://waie.be", "https://www.veilingvinder.be"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rode Kruislaan 11",
+      "addressLocality": "Haaltert",
+      "postalCode": "9450",
+      "addressCountry": "BE"
+    },
+    "email": "info@waie.be",
+    "telephone": "+32486118398"
+  }
+  </script>
+  <link rel="stylesheet" href="../assets/interactive.css">
+  <link rel="stylesheet" href="../assets/platform.css">
+</head>
+<body class="waie-platform">
+
+  <!-- Official CLOUDY MOON Verification Bar -->
+  <div class="pf-corp-bar">
+    <div class="pf-container pf-corp-inner">
+      <span>🏢 <strong>Official Website of CLOUDY MOON (CLOUDY MOON GCV)</strong> • Operating as <strong>WAIE App &amp; Game Platform</strong> (waie.be)</span>
+      <span class="pf-corp-meta"><strong>D-U-N-S®: 371669910</strong> • <strong>VAT/KBO: BE 0713.744.509</strong> • Rode Kruislaan 11, 9450 Haaltert, Belgium</span>
+    </div>
   </div>
-</div>
-<section class="hero-split"> <div class="container"> <div class="hero-split-grid"> <div class="hero-intro-col">
-<div class="hero-eyebrow-row"> <div class="hero-studio-chip tilt-card"> <img src="../assets/waie_logo.png" alt="WAIE" class="waie-logo-chip-img"> <span style="font-family:'Space Grotesk', monospace; font-size: 10.5px; font-weight: 800; background:#0F172A; color:#FFFFFF; padding: 3px 8px; border-radius: 6px; letter-spacing: 1.2px;"> GAME &amp; APP STUDIO </span> </div> <div class="hero-live-pill"> <span class="live-pulse-dot"></span> <span>BELGIUM • MOBILE APPS, TOOLS &amp; GAMES</span> </div> </div> <h1> Clever <span class="highlight-indigo">mobile apps</span> &amp; <span class="highlight-neon">tactile games</span> built with soul. </h1>
-<p class="hero-lead"> Welcome to <strong>CLOUDY MOON</strong> (<strong>CLOUDY MOON GCV</strong>, D-U-N-S® <code>371669910</code>), operating under its studio brand <strong>WAIE Studio</strong>. We are an independent Belgian <strong>app &amp; game development studio</strong>: from our upcoming AI thrift-store &amp; flea-market treasure scanner <strong>Schatzoeker</strong> to the optical laser puzzle <strong>Kromatik</strong>. Thoughtfully crafted, quick to use, and free of intrusive clutter. </p> <div class="hero-cta-row"> <a href="#schatzoeker" class="btn-primary" style="background:#C26343;"> <span>🔍</span> Discover Schatzoeker (Coming Soon) </a> <a href="#kromatik" class="btn-secondary"> <span>🔮</span> Play &amp; Explore Kromatik </a> </div> <div class="hero-metrics-bar">
-<div class="hero-metric-item"> <span class="hero-metric-val">Apps &amp; Games</span> <span class="hero-metric-label">Smart AI utilities &amp; puzzle games</span> </div> <div class="hero-metric-item"> <span class="hero-metric-val">Instant Value</span> <span class="hero-metric-label">Built for everyday moments</span> </div> <div class="hero-metric-item"> <span class="hero-metric-val">Privacy-First</span> <span class="hero-metric-label">EU cloud hosting &amp; transparent data</span> </div> </div> </div> <div class="hero-showcase-col"> <div class="hero-bento-stage">
-<div class="hero-app-showcase-card tilt-card" style="background: linear-gradient(145deg, #FAF6EE 0%, #EFE7DA 100%); border: 1.5px solid #E3D7C4; color: #231F1D;"> <div class="hero-card-top"> <img src="../assets/schatzoeker_icon.svg" alt="Schatzoeker App Icon" class="hero-card-icon" style="border: 1.5px solid #E3D7C4; background: #FAF6EE;"> <div> <span class="hero-card-tag" style="background:#C26343; color:#FFFFFF; border-color:#C26343;">🔍 COMING SOON • SMART MOBILE APP</span> <div class="hero-card-title" style="color:#231F1D;">Schatzoeker</div> <div style="font-size: 12.5px; color: #5D6431; font-weight: 800; margin-top: 2px;"> AI Thrift Store &amp; Flea Market Treasure Scanner </div> </div> </div>
-<p class="hero-card-desc" style="color:#574C44;"> Snap a photo of an item or an entire shelf in thrift stores and flea markets to instantly spot hidden gems, estimated resale values, and authenticity spot-checks. </p> <div class="hero-card-footer" style="border-top-color: rgba(35, 31, 29, 0.1);"> <div class="hero-card-pills"> <span class="hero-mini-pill" style="background:#FFFDF9; color:#231F1D; border-color:#E3D7C4;">📸 Shelf Radar</span> <span class="hero-mini-pill" style="background:#FFFDF9; color:#231F1D; border-color:#E3D7C4;">💎 Value Check</span> <span class="hero-mini-pill" style="background:#FFFDF9; color:#231F1D; border-color:#E3D7C4;">🏷️ Listing Drafts</span> </div>
-<a href="/en/schatzoeker.html" class="hero-card-link" style="color:#C26343;"> View App ➔ </a> </div> </div> <div class="hero-app-showcase-card tilt-card" style="background: linear-gradient(145deg, #EBF3EF 0%, #D6E4DE 100%); border: 1px solid #B8CEC4; color: #1E302E;"> <div class="hero-card-top"> <img src="../assets/kromatik_icon.png" alt="Kromatik Game Icon" class="hero-card-icon"> <div>
-<span class="hero-card-tag" style="background:#283836; color:#66C48A; border-color:#283836;">🔮 LIVE NOW • FLAGSHIP PUZZLE GAME</span> <div class="hero-card-title" style="color:#1E302E;">Kromatik</div> <div style="font-size: 12.5px; color: #2F6B48; font-weight: 800; margin-top: 2px;"> Zen Color &amp; Laser Puzzle </div> </div> </div> <p class="hero-card-desc" style="color:#3B524F;"> Place primary gems side by side to form optical mixing lenses, tilt mirrors 90°, and journey across 5 crystal worlds up to 8×8 grandmaster grids. </p>
-<div class="hero-card-footer" style="border-top-color: rgba(30, 48, 46, 0.1);"> <div class="hero-card-pills"> <span class="hero-mini-pill" style="background:#FFFFFF; color:#1E302E;">🎨 Color Alchemy</span> <span class="hero-mini-pill" style="background:#FFFFFF; color:#1E302E;">🪞 90° Mirrors</span> <span class="hero-mini-pill" style="background:#FFFFFF; color:#1E302E;">👑 Up to 8×8 Grids</span> </div> <a href="/en/kromatik.html" class="hero-card-link" style="color:#1E302E;"> Play &amp; Explore ➔
-</a> </div> </div> </div> </div> </div> </div> </section> <div class="marquee-container" aria-hidden="true"> <div class="marquee-track"> <div class="marquee-content"> <span class="marquee-item-highlight">✦ WAIE STUDIO • GAME &amp; APP DEVELOPMENT</span> <span>•</span> <span class="marquee-item-pink">COMING SOON: SCHATZOEKER THRIFT &amp; MARKET SCANNER</span> <span class="marquee-dot">●</span> <span class="marquee-item-accent">KROMATIK: ZEN COLOR &amp; LASER PUZZLE</span> <span class="marquee-dot">●</span> <span class="marquee-item-mint">SMART MOBILE APPS &amp; TACTILE GAMES</span> <span class="marquee-dot">●</span>
-<span>PRIVACY-FIRST &amp; EUROPEAN CLOUD HOSTING</span> <span class="marquee-dot">●</span> </div> <div class="marquee-content"> <span class="marquee-item-highlight">✦ WAIE STUDIO • GAME &amp; APP DEVELOPMENT</span> <span>•</span> <span class="marquee-item-pink">COMING SOON: SCHATZOEKER THRIFT &amp; MARKET SCANNER</span> <span class="marquee-dot">●</span> <span class="marquee-item-accent">KROMATIK: ZEN COLOR &amp; LASER PUZZLE</span> <span class="marquee-dot">●</span> <span class="marquee-item-mint">SMART MOBILE APPS &amp; TACTILE GAMES</span> <span class="marquee-dot">●</span> <span>PRIVACY-FIRST &amp; EUROPEAN CLOUD HOSTING</span>
-<span class="marquee-dot">●</span> </div> </div> </div>
-<section id="schatzoeker" style="padding: 60px 0 30px;" class="reveal-on-scroll"> <div class="container"> <div class="section-title" style="color:#C26343;">Upcoming Mobile App • Launching Soon</div> <h2 class="section-headline">Schatzoeker • Uncover Hidden Gems at Thrift Stores &amp; Markets</h2> <div class="featured-card tilt-card"> <div class="featured-content"> <div class="featured-badge" style="background:#FDF1EC; color:#C26343; border-color:#E3D7C4;">🔍 AI SHELF RADAR &amp; VALUE SCANNER • COMING TO ANDROID &amp; IOS</div> <div class="app-title-group">
-<img src="../assets/schatzoeker_icon.svg" alt="Schatzoeker App Icon" class="app-icon-img" style="border-color:#E3D7C4; background:#FAF6EE;"> <div> <h3 class="app-heading" style="color:#231F1D;">Schatzoeker</h3> <div class="app-subtitle" style="color:#5D6431;">Snap a shelf or vintage item and immediately spot high-value treasures</div> </div> </div> <p class="app-description" style="color:#4A403A;">
-Love browsing thrift shops, flea markets, and antique stalls? With <strong>Schatzoeker</strong> ("Treasure Hunter"), simply snap a photo of a full shelf or single item. Our AI Shelf Radar filters out everyday clutter, highlights sought-after design pieces, vintage ceramics, analog cameras, and collectibles, and gives you on-the-spot authenticity checks and resale estimates. </p> <div class="feature-grid">
-<div class="feature-item" style="background:#FFFDF9; color:#231F1D; border-color:#E3D7C4;"><span>📸</span> Full-Shelf AI Radar Scan</div> <div class="feature-item" style="background:#FFFDF9; color:#231F1D; border-color:#E3D7C4;"><span>💶</span> Estimated Resale Value</div> <div class="feature-item" style="background:#FFFDF9; color:#231F1D; border-color:#E3D7C4;"><span>🔎</span> Maker Marks &amp; Spot-Checks</div> <div class="feature-item" style="background:#FFFDF9; color:#231F1D; border-color:#E3D7C4;"><span>🏷️</span> Ready-to-Post Listing Copy</div> </div>
-<div style="display: flex; gap: 12px; flex-wrap: wrap;"> <a href="/en/schatzoeker.html" class="btn-primary" style="background:#C26343;"> <span>🔍</span> Explore Schatzoeker </a> <a href="mailto:info@waie.be?subject=Schatzoeker%20Early%20Access" class="btn-secondary" style="background:#FFFDF9; border-color:#E3D7C4; color:#231F1D;"> <span>✉️</span> Request Early Access </a> <a href="/en/privacy.html#schatzoeker-privacy" class="btn-secondary" style="background:#FFFDF9; border-color:#E3D7C4; color:#231F1D;"> <span>🔒</span> Privacy &amp; 0% Ads </a> </div> </div>
-<div> <img src="../assets/schatzoeker_preview.svg" alt="Schatzoeker Shelf Radar Scan Preview" style="width:100%; height:auto; display:block; border-radius:22px; box-shadow: 0 18px 40px rgba(35,31,29,0.12);"> </div> </div> </div> </section>
-<section id="kromatik" style="padding: 40px 0 30px;" class="reveal-on-scroll"> <div class="container"> <div class="section-title">Flagship Puzzle Game • Available Now</div> <h2 class="section-headline">Kromatik • Zen Color &amp; Laser Puzzle</h2> <div id="kromatik-live" class="kromatik-featured-card tilt-card"> <div class="featured-content"> <div class="featured-badge" style="background:#283836; color:#66C48A; border-color:#283836;">🔮 OPTICAL COLOR &amp; LASER PUZZLE • V2.1.6</div> <div class="app-title-group">
-<img src="../assets/kromatik_icon.png" alt="Kromatik App Icon" class="app-icon-img" style="border-color:#B8CEC4;"> <div> <h3 class="app-heading" style="color:#1E302E;">Kromatik</h3> <div class="app-subtitle" style="color:#2F6B48;">Mix primary gems, tilt mirrors 90° &amp; conquer 5 crystal worlds</div> </div> </div> <p class="app-description" style="color:#334E4B;">
-<strong>Kromatik</strong> is a relaxing yet clever logic puzzle game of color alchemy and light refraction. Place primary gems (Red, Yellow, and Blue) side by side on the board to form optical mixing lenses, shoot Orange, Purple, and Green laser beams across the grid, and solve every stage in 3 dynamic waves! </p> <div class="feature-grid"> <div class="feature-item" style="background:rgba(255,255,255,0.65); color:#1E302E; border-color:#B8CEC4;"><span>🔴🟡🔵</span> Mixing Lenses &amp; Cross-Alchemy</div>
-<div class="feature-item" style="background:rgba(255,255,255,0.65); color:#1E302E; border-color:#B8CEC4;"><span>🌊</span> 3 Dynamic Waves Per Level</div> <div class="feature-item" style="background:rgba(255,255,255,0.65); color:#1E302E; border-color:#B8CEC4;"><span>🪞</span> 90° Mirrors &amp; Prism Splitters</div> <div class="feature-item" style="background:rgba(255,255,255,0.65); color:#1E302E; border-color:#B8CEC4;"><span>👑</span> 5 Worlds + 7×7 &amp; 8×8 Grids</div> </div> <div style="display: flex; gap: 12px; flex-wrap: wrap;"> <a href="/en/kromatik.html" class="btn-primary" style="background:#283836; border-color:#1E2E2C;">
-<span>🔮</span> Explore Kromatik Page </a> <a href="../assets/kromatik-release.apk" download class="btn-secondary" style="background:#FFFFFF;"> <span>📦</span> Download APK (v2.1.6) </a> <a href="https://play.google.com/store/apps/details?id=com.waie.kromatik" target="_blank" class="btn-secondary" style="background:#FFFFFF;"> <span>▶</span> Google Play </a> <a href="/en/privacy.html#kromatik-privacy" class="btn-secondary" style="background:#FFFFFF;"> <span>🔒</span> Privacy </a> </div> </div> <div class="kromatik-stage-card"> <div class="kromatik-stage-header"> <span>🔮 KROMATIK • PLAY LIVE IN BROWSER</span> <div class="kromatik-wave-pills">
-<button type="button" class="kromatik-wave-btn is-active" data-wave="0">WAVE 1</button> <button type="button" class="kromatik-wave-btn" data-wave="1">WAVE 2</button> <button type="button" class="kromatik-wave-btn" data-wave="2">WAVE 3</button> </div> </div> <div class="kromatik-legend-bar"> <span>🔴 + 🟡 = <strong style="color:#EB8538;">Orange</strong></span> <span>🔴 + 🔵 = <strong style="color:#B363DF;">Purple</strong></span> <span>🟡 + 🔵 = <strong style="color:#56BF7C;">Green</strong></span> </div> <div class="kromatik-board-wrap">
-<canvas id="kromatik-mini-canvas" class="kromatik-canvas" width="320" height="320" title="Click a cell to place a gem or tilt a mirror!"></canvas> </div> <div class="kromatik-tray-bar"> <div class="kromatik-gem-selectors"> <button type="button" class="kromatik-gem-btn kromatik-gem-red" data-gem="red" title="Red Gem"></button> <button type="button" class="kromatik-gem-btn kromatik-gem-yellow is-selected" data-gem="yellow" title="Yellow Gem"></button> <button type="button" class="kromatik-gem-btn kromatik-gem-blue" data-gem="blue" title="Blue Gem"></button> </div> <div class="kromatik-action-btns">
-<button type="button" id="kromatik-btn-reset" class="kromatik-mini-btn">↺ Reset</button> <button type="button" id="kromatik-btn-next" class="kromatik-mini-btn" style="background:#56BF7C; color:#0E2918;">Next ➔</button> </div> </div> <div id="kromatik-status-text" class="kromatik-status-bar"> Place Yellow below Blue to activate the green target rings! </div> </div> </div> <div class="screenshots-showcase"> <div class="screenshots-title">Kromatik In-Game Screenshots (Click to enlarge)</div> <div class="screenshots-wrapper"> <button class="screenshots-nav-btn screenshots-nav-prev" aria-label="Previous">‹</button> <div class="screenshots-scroll">
-<div class="screenshot-card tilt-card"> <img src="../assets/screenshots/01_kromatik_mix_colors.png" alt="Kromatik Mix Colors & Lasers" loading="lazy"> <div class="screenshot-caption">🎨 Mix Colors &amp; Lasers</div> </div> <div class="screenshot-card tilt-card"> <img src="../assets/screenshots/02_kromatik_three_waves.png" alt="Kromatik 3 Waves Per Level" loading="lazy"> <div class="screenshot-caption">🌊 3 Waves Per Level</div> </div> <div class="screenshot-card tilt-card"> <img src="../assets/screenshots/03_kromatik_mirrors_splitters.png" alt="Kromatik Mirrors & Splitters" loading="lazy">
-<div class="screenshot-caption">🪞 Mirrors &amp; Splitters</div> </div> <div class="screenshot-card tilt-card"> <img src="../assets/screenshots/04_kromatik_endless_worlds.png" alt="Kromatik 5 Worlds & Cross-Alchemy" loading="lazy"> <div class="screenshot-caption">💎 5 Worlds &amp; Cross-Alchemy</div> </div> <div class="screenshot-card tilt-card"> <img src="../assets/screenshots/05_kromatik_grandmaster.png" alt="Kromatik 7x7 & 8x8 Grandmaster" loading="lazy"> <div class="screenshot-caption">👑 7×7 &amp; 8×8 Grandmaster</div> </div> </div> <button class="screenshots-nav-btn screenshots-nav-next" aria-label="Next">›</button> </div> </div> </div>
-</section> <section class="pillars-section reveal-on-scroll"> <div class="container"> <div class="section-title">Our Studio Philosophy</div> <h2 class="section-headline">Why users love WAIE apps &amp; games</h2> <div class="pillars-grid"> <div class="pillar-card tilt-card"> <div class="pillar-icon">📱</div> <h3>Smart Apps &amp; Tactile Games</h3> <p> We combine practical mobile utilities — such as real-world AI treasure scanning in <strong>Schatzoeker</strong> — with relaxing logic puzzles and card games you understand in seconds. </p> </div> <div class="pillar-card tilt-card"> <div class="pillar-icon">🎨</div> <h3>Distinct Handcrafted Identity</h3> <p>
-Every app and game has its own visual soul: from the warm vintage-atelier aesthetic of <strong>Schatzoeker</strong> to the botanical gem studio and laser prisms of <strong>Kromatik</strong>. </p> </div> <div class="pillar-card tilt-card"> <div class="pillar-icon">🛡️</div> <h3>Privacy-First &amp; European Cloud</h3> <p> Zero data selling and no intrusive trackers. User data and scans are processed securely within the European Union (GDPR) with instant in-app deletion controls. </p> </div> </div> </div> </section> <section id="organization" class="company-section reveal-on-scroll"> <div class="container">
-<div class="section-title">About the Studio &amp; Developer</div> <h2 class="section-headline">CLOUDY MOON • WAIE Game &amp; App Studio</h2> <div class="company-box tilt-card"> <div class="company-grid"> <div class="company-info"> <div style="margin-bottom: 16px;"> <img src="../assets/waie_logo.png" alt="WAIE" style="height: 34px; width: auto; display: block;"> </div> <p> <strong>WAIE Studio</strong> is the official app and game development studio of the Belgian company <strong>CLOUDY MOON</strong> (<strong>CLOUDY MOON GCV</strong>, D-U-N-S® <strong>371669910</strong>), registered at Rode Kruislaan 11, 9450 Haaltert, Belgium — specializing in smart mobile applications, AI utilities, puzzle games, and card games. </p> <table class="legal-table"> <tr> <td class="label">Legal Entity:</td>
-<td class="value">CLOUDY MOON (CLOUDY MOON GCV / SCS)</td> </tr> <tr> <td class="label">D-U-N-S® Number:</td> <td class="value">371669910</td> </tr> <tr> <td class="label">VAT / Enterprise Number:</td> <td class="value">BE 0713.744.509</td> </tr> <tr> <td class="label">Registered Office:</td> <td class="value">Rode Kruislaan 11, 9450 Haaltert, Belgium</td> </tr> <tr> <td class="label">Focus:</td> <td class="value">Mobile App &amp; Game Development</td> </tr> <tr> <td class="label">Official Corporate Domain:</td> <td class="value">https://www.cloudymoon.be (https://cloudymoon.be)</td> </tr> <tr> <td class="label">Trade Name &amp; Studio Brand:</td> <td class="value">WAIE Studio (https://waie.be)</td> </tr> <tr> <td class="label">Titles:</td> <td class="value">Kromatik (Available Now) • Schatzoeker (Launching Soon)</td> </tr> <tr> <td class="label">Contact:</td> <td class="value">info@waie.be / info@cloudymoon.be</td> </tr> <tr> <td class="label">Platforms:</td> <td class="value">iOS (Apple App Store), Android (Google Play Store) &amp; Web</td> </tr> </table> </div> <div class="contact-card"> <h4>Questions, feedback, or ideas?</h4> <p> For support with our apps and games, Schatzoeker early access, or privacy inquiries:
-</p> <a href="mailto:info@waie.be" class="contact-email-link"> <span>✉️</span> info@waie.be </a> <div style="margin-top: 16px; font-size: 13px; color: var(--text-muted);"> Typical response time within 24 hours on business days. </div> </div> </div> </div> </div> </section> <footer> <div class="container footer-wrapper"> <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;"> <img src="../assets/waie_logo.png" alt="WAIE" style="height: 20px; width: auto;"> <span>© 2026 <strong>CLOUDY MOON (CLOUDY MOON GCV)</strong> • D-U-N-S®: <strong>371669910</strong> • VAT: <strong>BE 0713.744.509</strong> • Rode Kruislaan 11, 9450 Haaltert, Belgium • Operating as <strong>WAIE Game &amp; App Studio</strong> (waie.be).</span> </div> <div class="footer-links"> <a href="/en/schatzoeker.html">Schatzoeker</a> <a href="/en/kromatik.html">Kromatik</a>
-<a href="/en/privacy.html">Privacy Policy</a> <a href="/en/terms.html">Terms of Service</a> <a href="mailto:info@waie.be">Contact</a> <a href="/" class="lang-switch-btn" title="Schakel naar Nederlands" style="padding: 4px 10px; font-size: 12px;"> <span>🇳🇱</span> NL </a> </div> </div> </footer> <script src="../assets/interactive.js"></script> </body> </html>
+
+  <!-- Sticky Header -->
+  <header class="pf-header">
+    <div class="pf-container pf-nav-bar">
+      <a href="/en/" class="pf-brand" aria-label="WAIE Platform Home">
+        <img src="../assets/waie_logo.png" alt="WAIE">
+        <span class="pf-brand-tag">App &amp; Game Platform</span>
+      </a>
+
+      <nav class="pf-nav-links" id="pf-nav-links">
+        <a href="#services">What We Build</a>
+        <a href="#affordable">Why Affordable</a>
+        <a href="#portfolio">Portfolio &amp; Our Apps</a>
+        <a href="#process">How It Works</a>
+        <a href="#company">About Us</a>
+        <a href="/en/privacy.html">Privacy</a>
+      </nav>
+
+      <div class="pf-nav-actions">
+        <a href="/" class="pf-lang-pill" title="Schakel naar Nederlands">🇳🇱 NL</a>
+        <a href="#project-intake" class="pf-btn pf-btn-primary pf-btn-sm">Start Your Project ➔</a>
+        <button type="button" class="pf-menu-toggle" id="pf-menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section class="pf-hero">
+    <div class="pf-container pf-hero-grid">
+      <div>
+        <div class="pf-eyebrow">
+          <span class="pf-dot-live"></span>
+          <span>BELGIAN HYBRID APP &amp; GAME DEVELOPMENT PLATFORM</span>
+        </div>
+        <h1>
+          Apps &amp; games <span class="pf-grad-text">for everyone</span>.<br>
+          Smartly built, truly affordable.
+        </h1>
+        <p class="pf-hero-lead">
+          At <strong>WAIE</strong>, we make high-craft mobile apps, web platforms, and games accessible to everyone — from entrepreneurs, SMEs, and clubs to individuals with a great idea. Powered by our hybrid platform of <strong>reusable WAIE building blocks, templates, and our own live products</strong>, we build your custom project <strong>affordably</strong> without bloated agency fees.
+        </p>
+
+        <div class="pf-hero-ctas">
+          <a href="#project-intake" class="pf-btn pf-btn-primary">
+            <span>✨</span> Submit Your Idea (Free Intake)
+          </a>
+          <a href="#portfolio" class="pf-btn pf-btn-outline">
+            <span>🚀</span> Explore Our Apps &amp; Games
+          </a>
+        </div>
+
+        <div class="pf-trust-grid">
+          <div class="pf-trust-pill">
+            <span class="pf-trust-title">💡 Tailored &amp; Affordable</span>
+            <span class="pf-trust-sub">Proven WAIE modules &amp; AI acceleration instead of heavy agency overhead</span>
+          </div>
+          <div class="pf-trust-pill">
+            <span class="pf-trust-title">📱 iOS, Android &amp; Web</span>
+            <span class="pf-trust-sub">One modern foundation for App Store, Google Play &amp; browser</span>
+          </div>
+          <div class="pf-trust-pill">
+            <span class="pf-trust-title">🇧🇪 Belgian &amp; GDPR-First</span>
+            <span class="pf-trust-sub">Direct contact with the builders &amp; EU cloud infrastructure</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Live Ecosystem Stack -->
+      <div class="pf-stack-panel">
+        <div class="pf-stack-header">
+          <span class="pf-stack-label">Live on the WAIE Platform</span>
+          <span class="pf-stack-badge">Our Products &amp; Proof</span>
+        </div>
+
+        <div class="pf-stack-list">
+          <a href="#case-glintz" class="pf-stack-item">
+            <img src="../assets/glintz_icon.png" alt="Glintz App Icon" class="pf-stack-icon">
+            <div class="pf-stack-body">
+              <span class="pf-stack-kicker" style="color:#FCD34D;">🔍 NEW MOBILE AI APP • ANDROID &amp; IOS</span>
+              <div class="pf-stack-name">Glintz</div>
+              <div class="pf-stack-desc">Scan thrift shelves to spot hidden treasures, resale values &amp; 1-tap listings.</div>
+            </div>
+            <span class="pf-stack-arrow">➔</span>
+          </a>
+
+          <a href="#case-veilingvinder" class="pf-stack-item">
+            <img src="../assets/veilingvinder_icon.svg" alt="Veilingvinder.be Icon" class="pf-stack-icon">
+            <div class="pf-stack-body">
+              <span class="pf-stack-kicker" style="color:#38BDF8;">🌐 LIVE WEB &amp; DATA PLATFORM • BENELUX</span>
+              <div class="pf-stack-name">Veilingvinder.be</div>
+              <div class="pf-stack-desc">All Benelux bankruptcy &amp; business auctions aggregated on one interactive map.</div>
+            </div>
+            <span class="pf-stack-arrow">➔</span>
+          </a>
+
+          <a href="#case-kromatik" class="pf-stack-item">
+            <img src="../assets/kromatik_icon.png" alt="Kromatik Game Icon" class="pf-stack-icon">
+            <div class="pf-stack-body">
+              <span class="pf-stack-kicker" style="color:#6EE7B7;">🔮 MOBILE &amp; WEB GAME • GOOGLE PLAY</span>
+              <div class="pf-stack-name">Kromatik (v2.1.6)</div>
+              <div class="pf-stack-desc">Optical color &amp; laser puzzle across 5 crystal worlds — playable live below!</div>
+            </div>
+            <span class="pf-stack-arrow">➔</span>
+          </a>
+        </div>
+
+        <a href="#project-intake" class="pf-stack-cta">
+          <span><strong>Your app, platform, or game next?</strong><br>Share your idea in 1 minute — free, non-binding tailored proposal.</span>
+          <span style="font-size:18px;">✨</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-container" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span class="marquee-item-highlight">✦ WAIE APP &amp; GAME DEVELOPMENT PLATFORM</span>
+        <span class="marquee-dot">●</span>
+        <span class="marquee-item-accent">AFFORDABLE CUSTOM DEVELOPMENT FOR EVERYONE</span>
+        <span class="marquee-dot">●</span>
+        <span class="marquee-item-mint">GLINTZ AI THRIFT SCANNER</span>
+        <span class="marquee-dot">●</span>
+        <span class="marquee-item-pink">VEILINGVINDER.BE BENELUX PLATFORM</span>
+        <span class="marquee-dot">●</span>
+        <span class="marquee-item-highlight">KROMATIK &amp; TACTILE GAMES</span>
+        <span class="marquee-dot">●</span>
+      </div>
+      <div class="marquee-content">
+        <span class="marquee-item-highlight">✦ WAIE APP &amp; GAME DEVELOPMENT PLATFORM</span>
+        <span class="marquee-dot">●</span>
+        <span class="marquee-item-accent">AFFORDABLE CUSTOM DEVELOPMENT FOR EVERYONE</span>
+        <span class="marquee-dot">●</span>
+        <span class="marquee-item-mint">GLINTZ AI THRIFT SCANNER</span>
+        <span class="marquee-dot">●</span>
+        <span class="marquee-item-pink">VEILINGVINDER.BE BENELUX PLATFORM</span>
+        <span class="marquee-dot">●</span>
+        <span class="marquee-item-highlight">KROMATIK &amp; TACTILE GAMES</span>
+        <span class="marquee-dot">●</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. HYBRID PLATFORM SERVICES -->
+  <section id="services" class="pf-section pf-section-alt">
+    <div class="pf-container">
+      <div class="pf-section-head">
+        <span class="pf-kicker">Hybrid Development Platform</span>
+        <h2 class="pf-h2">Custom apps &amp; games built for you, powered by proven WAIE products &amp; templates</h2>
+        <p class="pf-lead">
+          Great apps and engaging games shouldn't cost a fortune. Whether you want a customer mobile app, a smart data platform, or an original game, our hybrid platform pairs custom craftsmanship with ready-made WAIE modules.
+        </p>
+      </div>
+
+      <div class="pf-services-grid">
+        <div class="pf-service-card">
+          <div class="pf-service-icon">📱</div>
+          <h3>Custom Mobile Apps</h3>
+          <p>
+            Polished iPhone &amp; Android apps built from a single efficient codebase — from AI camera scanners (like <strong>Glintz</strong>) to booking, club, community, and business apps.
+          </p>
+          <div class="pf-tag-list">
+            <span class="pf-mini-tag">iOS &amp; Android</span>
+            <span class="pf-mini-tag">AI &amp; Vision</span>
+            <span class="pf-mini-tag">In-App Purchases</span>
+          </div>
+        </div>
+
+        <div class="pf-service-card">
+          <div class="pf-service-icon">🌐</div>
+          <h3>Web Platforms &amp; Portals</h3>
+          <p>
+            Fast web applications, aggregators, marketplaces, and dashboards (like <strong>Veilingvinder.be</strong>) featuring live maps, automated data connectors, and smart search.
+          </p>
+          <div class="pf-tag-list">
+            <span class="pf-mini-tag">SaaS &amp; Portals</span>
+            <span class="pf-mini-tag">Live Data &amp; Maps</span>
+            <span class="pf-mini-tag">SEO-Ready</span>
+          </div>
+        </div>
+
+        <div class="pf-service-card">
+          <div class="pf-service-icon">🎮</div>
+          <h3>Games for Everyone</h3>
+          <p>
+            Puzzle games, card games, educational games, or branded mini-games for your audience (like <strong>Kromatik</strong> &amp; <strong>Plinkzy</strong>) — ready for mobile stores and browser play.
+          </p>
+          <div class="pf-tag-list">
+            <span class="pf-mini-tag">Casual &amp; Puzzle Games</span>
+            <span class="pf-mini-tag">Gamification</span>
+            <span class="pf-mini-tag">Mobile &amp; Web</span>
+          </div>
+        </div>
+
+        <div class="pf-service-card">
+          <div class="pf-service-icon">🧩</div>
+          <h3>WAIE Templates &amp; Modules</h3>
+          <p>
+            Alongside client projects, we continuously ship our own WAIE apps and reusable building blocks (auth, EU cloud, AI, maps, game physics) so your project never starts from zero.
+          </p>
+          <div class="pf-tag-list">
+            <span class="pf-mini-tag">Fast Time-to-Market</span>
+            <span class="pf-mini-tag">Battle-Tested Code</span>
+            <span class="pf-mini-tag">EU Cloud (GDPR)</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="affordable" class="pf-afford-box">
+        <div>
+          <span class="pf-kicker" style="color:#A5B4FC;">Tailored &amp; Accessible • No Agency Bloat</span>
+          <h3>How do we make app &amp; game development affordable for everyone?</h3>
+          <p>
+            No rigid overpriced tiers — every project receives a transparent, right-sized proposal tailored to your idea and goals.
+          </p>
+        </div>
+
+        <div class="pf-afford-points">
+          <div class="pf-afford-point">
+            <strong>⚡ 60% Already Built</strong>
+            <span>Authentication, payments, AI pipelines, EU databases, and store publishing are reused straight from our own live WAIE products.</span>
+          </div>
+          <div class="pf-afford-point">
+            <strong>🤝 Direct Builder Contact</strong>
+            <span>No layers of account managers or agency overhead. You collaborate directly with the Belgian developers crafting your product.</span>
+          </div>
+          <div class="pf-afford-point">
+            <strong>🚀 Launch Lean &amp; Grow</strong>
+            <span>We focus on getting a crisp, working first version live quickly so you can test with real users and expand at your own pace.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PORTFOLIO & OUR OWN PRODUCTS -->
+  <section id="portfolio" class="pf-section">
+    <div class="pf-container">
+      <div class="pf-section-head">
+        <span class="pf-kicker">Proven in Production • Portfolio &amp; WAIE Originals</span>
+        <h2 class="pf-h2">See what is already running on the WAIE platform</h2>
+        <p class="pf-lead">
+          We don't just build for clients — we design, ship, and run our own apps, web platforms, and games every day. Explore our latest releases below.
+        </p>
+      </div>
+
+      <div class="pf-filter-bar" role="tablist" aria-label="Filter projects">
+        <button type="button" class="pf-filter-btn is-active" data-pf-filter="all">Show All (5)</button>
+        <button type="button" class="pf-filter-btn" data-pf-filter="app">📱 Mobile Apps</button>
+        <button type="button" class="pf-filter-btn" data-pf-filter="web">🌐 Web Platforms</button>
+        <button type="button" class="pf-filter-btn" data-pf-filter="game">🎮 Games</button>
+      </div>
+
+      <div class="pf-showcase-stack">
+
+        <!-- CASE 1: GLINTZ -->
+        <article id="case-glintz" class="pf-project-card pf-project-glintz" data-pf-cat="app">
+          <div>
+            <div class="pf-proj-badge" style="background:#103734; color:#FCD34D;">
+              🔍 NEW WAIE MOBILE AI APP • ANDROID &amp; IOS
+            </div>
+            <div class="pf-proj-head">
+              <img src="../assets/glintz_icon.png" alt="Glintz App Icon" class="pf-proj-icon">
+              <div>
+                <h3 class="pf-proj-title" style="color:#1F1916;">Glintz</h3>
+                <div class="pf-proj-sub" style="color:#C65D3B;">AI Thrift Store, Flea Market &amp; Treasure Scanner</div>
+              </div>
+            </div>
+            <p class="pf-proj-desc" style="color:#4A3F39;">
+              <strong>Glintz</strong> spots what others miss in thrift shops and flea markets. Snap a photo of a single item or an entire shelf: our AI highlights hidden gems, estimates resale value and safe buy price, lists authenticity checks, and writes ready-to-post listings for Vinted, 2dehands, Marktplaats, eBay, or Catawiki in one tap.
+            </p>
+            <div class="pf-proj-features">
+              <div class="pf-proj-feat" style="background:#FFFDF9; border:1px solid #E3D5BE; color:#2C221E;"><span>📸</span> Full Shelf &amp; Single-Item Scan</div>
+              <div class="pf-proj-feat" style="background:#FFFDF9; border:1px solid #E3D5BE; color:#2C221E;"><span>💎</span> Resale Value &amp; Safe Buy Cap</div>
+              <div class="pf-proj-feat" style="background:#FFFDF9; border:1px solid #E3D5BE; color:#2C221E;"><span>🏷️</span> 1-Tap Secondhand Ad Copy</div>
+              <div class="pf-proj-feat" style="background:#FFFDF9; border:1px solid #E3D5BE; color:#2C221E;"><span>🔒</span> 0% Ads &amp; EU Storage (Frankfurt)</div>
+            </div>
+            <div class="pf-proj-actions">
+              <a href="/en/glintz.html" class="pf-btn pf-btn-dark pf-btn-sm" style="background:#103734;">🔍 View Glintz Page</a>
+              <a href="#project-intake" class="pf-btn pf-btn-outline pf-btn-sm" data-pf-prefill="app" data-pf-note="I would love to build a smart mobile (AI) app similar to Glintz.">✨ Build a Similar AI App?</a>
+              <a href="/glintz/privacy.html" class="pf-btn pf-btn-outline pf-btn-sm">🛡️ Privacy &amp; Terms</a>
+            </div>
+          </div>
+
+          <div class="pf-glintz-phones">
+            <div class="pf-phone-frame">
+              <img src="../assets/screenshots/glintz_03_scan.png" alt="Glintz Shelf Scan Results" loading="lazy">
+              <div class="pf-phone-caption">📸 AI Shelf Scan &amp; Value</div>
+            </div>
+            <div class="pf-phone-frame">
+              <img src="../assets/screenshots/glintz_02_home.png" alt="Glintz Home & Treasure Vault" loading="lazy">
+              <div class="pf-phone-caption">💎 Scan &amp; Sell in 1 Tap</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CASE 2: VEILINGVINDER.BE -->
+        <article id="case-veilingvinder" class="pf-project-card pf-project-veiling" data-pf-cat="web">
+          <div>
+            <div class="pf-proj-badge" style="background:rgba(251,191,36,0.16); color:#FCD34D; border:1px solid rgba(251,191,36,0.4);">
+              🌐 LIVE WEB &amp; DATA PLATFORM • BELGIUM, NETHERLANDS &amp; LUXEMBOURG
+            </div>
+            <div class="pf-proj-head">
+              <img src="../assets/veilingvinder_icon.svg" alt="Veilingvinder.be Logo" class="pf-proj-icon">
+              <div>
+                <h3 class="pf-proj-title" style="color:#FFFFFF;">Veilingvinder.be</h3>
+                <div class="pf-proj-sub" style="color:#FBBF24;">All Benelux Bankruptcy &amp; Business Auctions on One Map</div>
+              </div>
+            </div>
+            <p class="pf-proj-desc" style="color:#CBD5E1;">
+              <strong>Veilingvinder.be</strong> aggregates thousands of live bankruptcy and commercial auction lots across Belgium, the Netherlands, and Luxembourg (including Vavato, Troostwijk, Auctim, Belga Veilingen, Hammertime, and Vlavem) into one fast platform with an interactive split-view Benelux map, live countdowns, zero-bid filters, and estimated market discounts.
+            </p>
+            <div class="pf-proj-features">
+              <div class="pf-proj-feat" style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); color:#F8FAFC;"><span>🗺️</span> Interactive Benelux Map</div>
+              <div class="pf-proj-feat" style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); color:#F8FAFC;"><span>⚡</span> Live Countdowns &amp; Top Deals</div>
+              <div class="pf-proj-feat" style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); color:#F8FAFC;"><span>🔗</span> Automated Auction Connectors</div>
+              <div class="pf-proj-feat" style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); color:#F8FAFC;"><span>🤖</span> Smart Faceted Search &amp; Alerts</div>
+            </div>
+            <div class="pf-proj-actions">
+              <a href="https://www.veilingvinder.be" target="_blank" rel="noopener" class="pf-btn pf-btn-primary pf-btn-sm" style="background:#F59E0B; color:#0F172A !important; box-shadow:none;">🌐 Visit veilingvinder.be ↗</a>
+              <a href="#project-intake" class="pf-btn pf-btn-outline pf-btn-sm" style="background:rgba(255,255,255,0.08); border-color:#475569; color:#FFFFFF !important;" data-pf-prefill="web" data-pf-note="I would like to build a web platform, directory, or aggregator similar to Veilingvinder.be.">✨ Build a Similar Web Platform?</a>
+            </div>
+          </div>
+
+          <div>
+            <img src="../assets/veilingvinder_preview.svg" alt="Veilingvinder.be Live Lots & Benelux Map" style="width:100%; height:auto; display:block; border-radius:22px; box-shadow:0 22px 48px rgba(0,0,0,0.35);">
+          </div>
+        </article>
+
+        <!-- CASE 3: KROMATIK -->
+        <article id="case-kromatik" class="pf-project-card pf-project-kromatik" data-pf-cat="game">
+          <div>
+            <div class="pf-proj-badge" style="background:#283836; color:#66C48A;">
+              🔮 CROSS-PLATFORM PUZZLE GAME • GOOGLE PLAY, APK &amp; WEB (V2.1.6)
+            </div>
+            <div class="pf-proj-head">
+              <img src="../assets/kromatik_icon.png" alt="Kromatik Game Icon" class="pf-proj-icon">
+              <div>
+                <h3 class="pf-proj-title" style="color:#1E302E;">Kromatik</h3>
+                <div class="pf-proj-sub" style="color:#2F6B48;">Zen Color &amp; Laser Puzzle — Play live right here!</div>
+              </div>
+            </div>
+            <p class="pf-proj-desc" style="color:#2F4744;">
+              <strong>Kromatik</strong> showcases how smooth and tactile our cross-platform games feel on mobile and web alike. Pair primary gems to blend colored laser beams, tilt 90° mirrors, and master 5 crystal worlds up to 8×8 grandmaster boards. Try a live level right on the interactive board!
+            </p>
+            <div class="pf-proj-features">
+              <div class="pf-proj-feat" style="background:rgba(255,255,255,0.7); border:1px solid #B8CEC4; color:#1E302E;"><span>🔴🟡🔵</span> Color Alchemy &amp; Lasers</div>
+              <div class="pf-proj-feat" style="background:rgba(255,255,255,0.7); border:1px solid #B8CEC4; color:#1E302E;"><span>🌊</span> 3 Dynamic Waves / Level</div>
+              <div class="pf-proj-feat" style="background:rgba(255,255,255,0.7); border:1px solid #B8CEC4; color:#1E302E;"><span>🪞</span> 90° Mirrors &amp; Splitters</div>
+              <div class="pf-proj-feat" style="background:rgba(255,255,255,0.7); border:1px solid #B8CEC4; color:#1E302E;"><span>📱</span> Android, iOS &amp; HTML5 Web</div>
+            </div>
+            <div class="pf-proj-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.waie.kromatik" target="_blank" rel="noopener" class="pf-btn pf-btn-dark pf-btn-sm" style="background:#283836;">▶ Google Play</a>
+              <a href="/en/kromatik.html" class="pf-btn pf-btn-outline pf-btn-sm">🔮 Kromatik Page</a>
+              <a href="../assets/kromatik-release.apk" download class="pf-btn pf-btn-outline pf-btn-sm">📦 APK (v2.1.6)</a>
+              <a href="#project-intake" class="pf-btn pf-btn-outline pf-btn-sm" data-pf-prefill="game" data-pf-note="I would like to build a custom mobile or browser game!">🎮 Build Your Own Game?</a>
+            </div>
+          </div>
+
+          <div class="kromatik-stage-card">
+            <div class="kromatik-stage-header">
+              <span>🔮 PLAY KROMATIK LIVE</span>
+              <div class="kromatik-wave-pills">
+                <button type="button" class="kromatik-wave-btn is-active" data-wave="0">WAVE 1</button>
+                <button type="button" class="kromatik-wave-btn" data-wave="1">WAVE 2</button>
+                <button type="button" class="kromatik-wave-btn" data-wave="2">WAVE 3</button>
+              </div>
+            </div>
+            <div class="kromatik-legend-bar">
+              <span>🔴 + 🟡 = <strong style="color:#EB8538;">Orange</strong></span>
+              <span>🔴 + 🔵 = <strong style="color:#B363DF;">Purple</strong></span>
+              <span>🟡 + 🔵 = <strong style="color:#56BF7C;">Green</strong></span>
+            </div>
+            <div class="kromatik-board-wrap">
+              <canvas id="kromatik-mini-canvas" class="kromatik-canvas" width="320" height="320" title="Click a tile to place a gem or rotate a mirror!"></canvas>
+            </div>
+            <div class="kromatik-tray-bar">
+              <div class="kromatik-gem-selectors">
+                <button type="button" class="kromatik-gem-btn kromatik-gem-red" data-gem="red" title="Red gem"></button>
+                <button type="button" class="kromatik-gem-btn kromatik-gem-yellow is-selected" data-gem="yellow" title="Yellow gem"></button>
+                <button type="button" class="kromatik-gem-btn kromatik-gem-blue" data-gem="blue" title="Blue gem"></button>
+              </div>
+              <div class="kromatik-action-btns">
+                <button type="button" id="kromatik-btn-reset" class="kromatik-mini-btn">↺ Reset</button>
+                <button type="button" id="kromatik-btn-next" class="kromatik-mini-btn" style="background:#56BF7C; color:#0E2918;">Next ➔</button>
+              </div>
+            </div>
+            <div id="kromatik-status-text" class="kromatik-status-bar">
+              Place Yellow below Blue to light up the green target rings!
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- More from WAIE -->
+      <div class="pf-catalog-grid">
+        <div class="pf-catalog-card" data-pf-cat="game">
+          <div>
+            <div class="pf-catalog-top">
+              <img src="../assets/plinkzy_icon.jpg" alt="Plinkzy Game Icon">
+              <div>
+                <span style="font-size:11px;font-weight:800;color:var(--pf-indigo);text-transform:uppercase;">🎮 Arcade Physics Game</span>
+                <h4 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:800;">Plinkzy</h4>
+              </div>
+            </div>
+            <p style="font-size:14px;color:var(--pf-muted);">
+              Tactile coin-drop arcade physics game featuring 8 unique coins, dynamic bumpers, and wave rewards for Android &amp; iOS.
+            </p>
+          </div>
+          <a href="/en/plinkzy.html" class="pf-btn pf-btn-outline pf-btn-sm">View Plinkzy ➔</a>
+        </div>
+
+        <div class="pf-catalog-card" data-pf-cat="app">
+          <div>
+            <div class="pf-catalog-top">
+              <img src="../assets/gutzy_icon.jpg" alt="Gutzy App Icon">
+              <div>
+                <span style="font-size:11px;font-weight:800;color:var(--pf-emerald);text-transform:uppercase;">📱 Lifestyle &amp; Decision App</span>
+                <h4 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:800;">Gutzy</h4>
+              </div>
+            </div>
+            <p style="font-size:14px;color:var(--pf-muted);">
+              Beat overthinking with a tactile 3D coin flip ritual, spin wheel, and retro receipt keepsakes designed to reveal your gut instinct.
+            </p>
+          </div>
+          <a href="/en/gutzy.html" class="pf-btn pf-btn-outline pf-btn-sm">View Gutzy ➔</a>
+        </div>
+
+        <div class="pf-catalog-card pf-catalog-cta-card" data-pf-cat="app web game">
+          <div>
+            <span style="font-size:11.5px;font-weight:900;color:var(--pf-indigo);text-transform:uppercase;letter-spacing:0.8px;">✨ YOUR PROJECT NEXT?</span>
+            <h4 style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:900;margin:6px 0 8px;">Have an idea for an app, platform, or game?</h4>
+            <p style="font-size:14px;color:var(--pf-muted);">
+              Big or small, commercial or personal — we help shape it for free and build it affordably.
+            </p>
+          </div>
+          <a href="#project-intake" class="pf-btn pf-btn-primary pf-btn-sm">Submit Your Idea ➔</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. HOW IT WORKS -->
+  <section id="process" class="pf-section pf-section-alt">
+    <div class="pf-container">
+      <div class="pf-section-head is-center">
+        <span class="pf-kicker">Simple &amp; Transparent</span>
+        <h2 class="pf-h2">From rough idea to live app or game in 4 clear steps</h2>
+        <p class="pf-lead">
+          No technical spec sheet required. Describe your goal in plain language and we guide you every step of the way.
+        </p>
+      </div>
+
+      <div class="pf-steps-grid">
+        <div class="pf-step-card">
+          <span class="pf-step-num">Step 01</span>
+          <h3>Share your idea</h3>
+          <p>Tell us what you want to create using the quick intake below. A few sentences in plain words are all we need.</p>
+        </div>
+        <div class="pf-step-card">
+          <span class="pf-step-num">Step 02</span>
+          <h3>Affordable tailored plan</h3>
+          <p>We match your idea with existing WAIE building blocks to keep both timeline and cost remarkably accessible.</p>
+        </div>
+        <div class="pf-step-card">
+          <span class="pf-step-num">Step 03</span>
+          <h3>Fast prototype &amp; build</h3>
+          <p>Test an interactive version early on your phone or browser so we refine the experience together.</p>
+        </div>
+        <div class="pf-step-card">
+          <span class="pf-step-num">Step 04</span>
+          <h3>Store &amp; Web Launch</h3>
+          <p>We handle final polish, GDPR compliance, and publishing to Google Play, Apple App Store, or your web domain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PROJECT INTAKE -->
+  <section id="project-intake" class="pf-section">
+    <div class="pf-container">
+      <div class="pf-intake-wrap">
+        <div>
+          <span class="pf-kicker">Free Project Intake</span>
+          <h2 class="pf-h2">Let's build your app, web platform, or game affordably</h2>
+          <p class="pf-lead">
+            Whether you want a smart AI mobile app like <strong>Glintz</strong>, a live web aggregator like <strong>Veilingvinder.be</strong>, or an original game like <strong>Kromatik</strong> — tell us what you have in mind.
+          </p>
+
+          <div class="pf-intake-promise">
+            <ul>
+              <li><span>✅</span> <span><strong>100% non-binding &amp; confidential:</strong> your idea stays yours.</span></li>
+              <li><span>✅</span> <span><strong>Affordable by design:</strong> honest advice on the smartest way to build.</span></li>
+              <li><span>✅</span> <span><strong>Fast response:</strong> personal reply within 24 hours on business days.</span></li>
+            </ul>
+          </div>
+
+          <div style="margin-top:18px;font-size:13.5px;color:var(--pf-subtle);">
+            Prefer direct email? Write to <a href="mailto:info@waie.be" style="color:var(--pf-indigo);font-weight:800;">info@waie.be</a>.
+          </div>
+        </div>
+
+        <form id="pf-intake-form" class="pf-intake-form">
+          <div>
+            <label class="pf-field-label">1. What would you like to build?</label>
+            <div class="pf-chip-group" data-chip-group="type">
+              <button type="button" class="pf-choice-chip is-selected" data-chip-val="app">📱 Mobile App</button>
+              <button type="button" class="pf-choice-chip" data-chip-val="web">🌐 Web Platform / Portal</button>
+              <button type="button" class="pf-choice-chip" data-chip-val="game">🎮 Game</button>
+              <button type="button" class="pf-choice-chip" data-chip-val="advies">💡 Combination / Advice</button>
+            </div>
+          </div>
+
+          <div>
+            <label class="pf-field-label">2. Who is this project for?</label>
+            <div class="pf-chip-group" data-chip-group="audience">
+              <button type="button" class="pf-choice-chip is-selected">Entrepreneur / SME</button>
+              <button type="button" class="pf-choice-chip">Individual / Creator</button>
+              <button type="button" class="pf-choice-chip">Club / Association / Event</button>
+              <button type="button" class="pf-choice-chip">Established Company</button>
+            </div>
+          </div>
+
+          <div>
+            <label class="pf-field-label">3. Target platforms (multiple allowed)</label>
+            <div class="pf-chip-group" data-chip-group="platform" data-chip-multi="true">
+              <button type="button" class="pf-choice-chip is-selected">iPhone &amp; Android</button>
+              <button type="button" class="pf-choice-chip">Web / Browser</button>
+              <button type="button" class="pf-choice-chip">Advise me</button>
+            </div>
+          </div>
+
+          <div class="pf-input-row">
+            <div>
+              <label class="pf-field-label" for="pf-name-input">Your name (or company)</label>
+              <input type="text" id="pf-name-input" class="pf-input" placeholder="Jane Doe" required>
+            </div>
+            <div>
+              <label class="pf-field-label" for="pf-contact-input">Email or phone</label>
+              <input type="text" id="pf-contact-input" class="pf-input" placeholder="jane@example.com" required>
+            </div>
+          </div>
+
+          <div>
+            <label class="pf-field-label" for="pf-idea-input">Briefly describe your idea</label>
+            <textarea id="pf-idea-input" class="pf-textarea" placeholder="Tell us in a few sentences what your app, platform, or game should do..." required></textarea>
+          </div>
+
+          <button type="submit" class="pf-btn pf-btn-primary" style="width:100%;padding:15px 24px;font-size:15.5px;">
+            🚀 Send Non-Binding Project Inquiry
+          </button>
+
+          <div id="pf-intake-result" class="pf-intake-result" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. COMPANY & LEGAL IDENTITY -->
+  <section id="company" class="pf-section pf-section-alt">
+    <div class="pf-container">
+      <div class="pf-section-head">
+        <span class="pf-kicker">Corporate &amp; Developer Identity</span>
+        <h2 class="pf-h2">CLOUDY MOON • WAIE App &amp; Game Platform</h2>
+      </div>
+
+      <div class="pf-company-card">
+        <div>
+          <img src="../assets/waie_logo.png" alt="WAIE" style="height:32px;width:auto;margin-bottom:14px;">
+          <p style="font-size:14.5px;color:var(--pf-muted);line-height:1.65;">
+            <strong>WAIE</strong> is the official app and game development platform and publishing studio of Belgian company <strong>CLOUDY MOON</strong> (<strong>CLOUDY MOON GCV</strong>, D-U-N-S® <strong>371669910</strong>), registered at Rode Kruislaan 11, 9450 Haaltert, Belgium. We deliver affordable custom mobile apps, web platforms, and games alongside our own digital products.
+          </p>
+
+          <table class="pf-legal-table">
+            <tr><td class="pf-lbl">Legal Entity:</td><td class="pf-val">CLOUDY MOON (CLOUDY MOON GCV / SCS)</td></tr>
+            <tr><td class="pf-lbl">D-U-N-S® Number:</td><td class="pf-val">371669910</td></tr>
+            <tr><td class="pf-lbl">VAT / Company Number:</td><td class="pf-val">BE 0713.744.509</td></tr>
+            <tr><td class="pf-lbl">Registered Office:</td><td class="pf-val">Rode Kruislaan 11, 9450 Haaltert, Belgium</td></tr>
+            <tr><td class="pf-lbl">Platform &amp; Studio Brand:</td><td class="pf-val">WAIE (https://waie.be)</td></tr>
+            <tr><td class="pf-lbl">Official Corporate Domain:</td><td class="pf-val">https://www.cloudymoon.be</td></tr>
+            <tr><td class="pf-lbl">Flagship Products:</td><td class="pf-val">Glintz • Veilingvinder.be • Kromatik • Plinkzy • Gutzy</td></tr>
+            <tr><td class="pf-lbl">Contact:</td><td class="pf-val">info@waie.be / info@cloudymoon.be</td></tr>
+          </table>
+        </div>
+
+        <div class="pf-contact-box">
+          <span style="font-size:11.5px;font-weight:800;color:var(--pf-indigo);text-transform:uppercase;letter-spacing:0.8px;">Direct Contact</span>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:900;">Ready to discuss your project?</h3>
+          <p style="font-size:14px;color:var(--pf-muted);line-height:1.55;">
+            For custom app or game inquiries, partnerships, product support, or privacy requests:
+          </p>
+          <a href="mailto:info@waie.be" style="font-size:17px;font-weight:900;color:var(--pf-indigo);display:inline-flex;align-items:center;gap:8px;">
+            ✉️ info@waie.be
+          </a>
+          <a href="#project-intake" class="pf-btn pf-btn-dark pf-btn-sm" style="margin-top:8px;">Open Project Intake ➔</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="pf-footer">
+    <div class="pf-container pf-footer-inner">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+        <img src="../assets/waie_logo.png" alt="WAIE" style="height:20px;width:auto;">
+        <span>© 2026 <strong>CLOUDY MOON (CLOUDY MOON GCV)</strong> • D-U-N-S®: <strong>371669910</strong> • VAT: <strong>BE 0713.744.509</strong> • Haaltert, Belgium • <strong>WAIE App &amp; Game Platform</strong></span>
+      </div>
+      <div class="pf-footer-links">
+        <a href="/en/glintz.html">Glintz</a>
+        <a href="https://www.veilingvinder.be" target="_blank" rel="noopener">Veilingvinder.be</a>
+        <a href="/en/kromatik.html">Kromatik</a>
+        <a href="/en/privacy.html">Privacy Policy</a>
+        <a href="/en/terms.html">Terms of Service</a>
+        <a href="mailto:info@waie.be">Contact</a>
+        <a href="/" class="pf-lang-pill" style="padding:4px 10px;font-size:12px;">🇳🇱 NL</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/interactive.js"></script>
+  <script src="../assets/platform.js"></script>
+</body>
+</html>
