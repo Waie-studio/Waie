@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Glintz • AI Thrift Store, Flea Market &amp; Treasure Scanner • WAIE Platform</title>
-  <meta name="description" content="Glintz is the smart mobile AI app by WAIE (CLOUDY MOON) that scans thrift-store shelves and flea-market finds, estimates resale value, and drafts 1-tap listings.">
+  <title>Glintz — Treasure Hunter · AI Value Scanner &amp; Listing Studio · WAIE</title>
+  <meta name="description" content="Glintz — Treasure Hunter (by WAIE / CLOUDY MOON) scans vintage, design, and thrift-store shelves with AI: Shelf Radar, Market Prices, Profit Calculator, 1-Tap Listing Studio, and Treasure Vault.">
   <link rel="canonical" href="https://waie.be/en/glintz.html">
   <link rel="alternate" hreflang="nl" href="https://waie.be/glintz.html">
   <link rel="alternate" hreflang="en" href="https://waie.be/en/glintz.html">
@@ -12,162 +12,382 @@
   <link rel="icon" type="image/png" href="../assets/glintz_icon.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://waie.be/en/glintz.html">
-  <meta property="og:title" content="Glintz • Scan thrift shelves &amp; spot what a find is really worth">
-  <meta property="og:description" content="Snap a photo of one item or a full thrift shelf. Spot hidden gems, resale values, authenticity checks, and 1-tap resale listings.">
+  <meta property="og:title" content="Glintz — Treasure Hunter · Spot hidden gems in seconds">
+  <meta property="og:description" content="Photograph a single item or a full thrift shelf. Reveal resale values, hallmark checks, net profit margins, and 1-tap marketplace listings.">
   <meta property="og:image" content="https://waie.be/assets/glintz_feature.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/interactive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/platform.css">
   <style>
-    body.glintz-page { background: #FAF5EB; color: #2C221E; font-family: 'Plus Jakarta Sans', sans-serif; }
-    .gz-hero { padding: 52px 0 44px; text-align: center; }
-    .gz-icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 20px 44px rgba(16, 55, 52, 0.22); border: 2px solid #E5D9C3; margin-bottom: 18px; }
-    .gz-title { font-family: 'Fraunces', Georgia, serif; font-size: clamp(38px, 5vw, 56px); font-weight: 800; letter-spacing: -1px; color: #103734; margin-bottom: 10px; }
-    .gz-sub { font-size: 18.5px; color: #5C4E46; max-width: 740px; margin: 0 auto 24px; line-height: 1.6; }
-    .gz-screens { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 38px 0 56px; }
-    .gz-screen-card { background: #FFFFFF; border: 2px solid #E5D9C3; border-radius: 24px; padding: 8px; box-shadow: 0 16px 36px rgba(44, 34, 30, 0.1); text-align: center; transition: transform 0.2s ease; }
-    .gz-screen-card:hover { transform: translateY(-6px); }
-    .gz-screen-card img { width: 100%; height: auto; border-radius: 17px; display: block; }
-    .gz-screen-cap { font-size: 12.5px; font-weight: 800; padding: 9px 4px 4px; color: #103734; }
-    .gz-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 56px; }
-    .gz-card { background: #FFFFFF; border: 1.5px solid #E5D9C3; border-radius: 24px; padding: 28px 24px; text-align: left; }
-    .gz-card h3 { font-family: 'Fraunces', Georgia, serif; font-size: 21px; margin: 10px 0 8px; color: #103734; }
-    .gz-card p { font-size: 14.5px; color: #5C4E46; line-height: 1.6; }
-    .gz-platform-banner { background: linear-gradient(135deg, #103734 0%, #0F172A 100%); color: #FFFFFF; border-radius: 28px; padding: 38px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; margin-bottom: 64px; }
-    @media (max-width: 900px) { .gz-screens { grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 28px 0 40px; } .gz-grid-3 { grid-template-columns: 1fr; gap: 16px; margin-bottom: 36px; } .gz-platform-banner { padding: 24px 18px; border-radius: 22px; } }
-    @media (max-width: 640px) { .gz-hero { padding: 30px 0 36px; } .gz-icon { width: 88px; height: 88px; border-radius: 22px; } .gz-sub { font-size: 15.5px; } .gz-hide-xs { display: none; } #glintz-contact { padding: 22px 16px !important; border-radius: 22px !important; } .gz-platform-banner .pf-btn { width: 100%; } }
+    .gz-hero {
+      padding: 72px 0 60px;
+      background: var(--sc-glintz-bg);
+      border-bottom: 1px solid var(--sc-glintz-line);
+    }
+    .gz-hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .gz-app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .gz-app-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      border: 1px solid var(--sc-glintz-line);
+      box-shadow: 0 12px 28px rgba(16, 55, 52, 0.16);
+      object-fit: cover;
+      background: #103734;
+    }
+    .gz-hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(34px, 4.4vw, 52px);
+      font-weight: 700;
+      letter-spacing: -1.4px;
+      line-height: 1.08;
+      color: var(--sc-ink);
+      margin-bottom: 18px;
+    }
+    .gz-hero h1 span {
+      color: #6E7684;
+      font-weight: 600;
+    }
+    .gz-lead {
+      font-size: 16.5px;
+      color: var(--sc-muted);
+      line-height: 1.7;
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+    .gz-meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 24px;
+    }
+    .gz-screens-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .gz-screen-item {
+      background: var(--sc-glintz-bg);
+      border: 1px solid var(--sc-glintz-line);
+      border-radius: 22px;
+      padding: 12px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .gz-screen-item:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--sc-shadow-card);
+    }
+    .gz-screen-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+      border: 1px solid rgba(17, 19, 24, 0.06);
+    }
+    .gz-screen-meta {
+      padding: 12px 6px 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .gz-screen-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--sc-ink);
+    }
+    .gz-screen-num {
+      font-family: 'Space Grotesk', monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--sc-subtle);
+    }
+    .gz-studio-strip {
+      background: var(--sc-stone);
+      border: 1px solid var(--sc-line);
+      border-radius: var(--sc-radius-xl);
+      padding: 36px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+    @media (max-width: 920px) {
+      .gz-hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .gz-screens-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    }
+    @media (max-width: 600px) {
+      .gz-hero { padding: 42px 0 44px; }
+      .gz-app-icon { width: 60px; height: 60px; border-radius: 15px; }
+      .gz-studio-strip { padding: 26px 22px; }
+      .gz-studio-strip .pf-btn { width: 100%; }
+    }
   </style>
 </head>
-<body class="glintz-page">
-  <header class="pf-header" style="background:rgba(250,245,235,0.92);border-bottom-color:#E5D9C3;">
+<body class="waie-platform">
+
+  <header class="pf-header">
     <div class="pf-container pf-nav-bar">
-      <a href="/en/" class="pf-brand">
+      <a href="/en/" class="pf-brand" aria-label="Back to WAIE">
         <img src="../assets/waie_logo.png" alt="WAIE">
-        <span class="pf-brand-tag">WAIE Original App</span>
+        <span class="pf-brand-divider" aria-hidden="true"></span>
+        <span class="pf-brand-sub">Glintz · WAIE Release</span>
       </a>
+
+      <nav class="pf-nav-links" id="pf-nav-links">
+        <a href="/en/">← WAIE Overview</a>
+        <a href="#screens">App Screens</a>
+        <a href="#features">Capabilities</a>
+        <a href="/en/privacy.html#glintz-privacy">Privacy</a>
+        <a href="/en/terms.html#glintz-terms">Terms</a>
+        <a href="#glintz-contact" class="pf-btn pf-btn-primary pf-btn-sm pf-nav-drawer-cta" style="background:#103734;border-color:#103734;">Request access</a>
+      </nav>
+
       <div class="pf-nav-actions">
-        <a href="/en/" style="font-size:13.5px;font-weight:800;color:#5C4E46;margin-right:4px;white-space:nowrap;">← WAIE</a>
-        <a href="/en/privacy.html#glintz-privacy" class="gz-hide-xs" style="font-size:13.5px;font-weight:800;color:#5C4E46;margin-right:6px;">Privacy</a>
-        <a href="/en/terms.html#glintz-terms" class="gz-hide-xs" style="font-size:13.5px;font-weight:800;color:#5C4E46;margin-right:6px;">Terms</a>
-        <a href="/glintz.html" class="pf-lang-pill">🇳🇱 NL</a>
+        <a href="/glintz.html" class="pf-lang-pill">NL</a>
+        <a href="#glintz-contact" class="pf-btn pf-btn-primary pf-btn-sm" style="background:#103734;border-color:#103734;">Access &amp; contact</a>
+        <button type="button" class="pf-menu-toggle" id="pf-menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
 
-  <main class="pf-container">
-    <section class="gz-hero">
-      <img src="../assets/glintz_icon.png" alt="Glintz App Icon" class="gz-icon">
+  <!-- HERO -->
+  <section class="gz-hero">
+    <div class="pf-container gz-hero-grid">
       <div>
-        <span style="display:inline-block;background:#103734;color:#FCD34D;font-size:11.5px;font-weight:800;padding:5px 14px;border-radius:999px;letter-spacing:0.6px;margin-bottom:14px;">
-          🔍 MOBILE AI APP BY WAIE • ANDROID &amp; IOS
-        </span>
-      </div>
-      <h1 class="gz-title">Glintz</h1>
-      <p class="gz-sub">
-        <strong>Glintz sees what others miss in thrift shops and flea markets.</strong> Photograph a single item or a whole shelf: AI pinpoints hidden treasures, estimates resale value, and drafts ready-to-post listings in one tap.
-      </p>
+        <div class="gz-app-badge">
+          <img src="../assets/glintz_icon.png" alt="Glintz — Treasure Hunter logo" class="gz-app-icon">
+          <div>
+            <span class="pf-kicker" style="margin-bottom:4px;color:#103734;">WAIE Original · Mobile AI App · v1.0</span>
+            <div style="font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;color:var(--sc-ink);">Glintz — Treasure Hunter</div>
+          </div>
+        </div>
 
-      <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
-        <a href="#glintz-contact" class="pf-btn pf-btn-dark" style="background:#C65D3B;">
-          ✉️ Request Glintz Early Access
-        </a>
-        <a href="/en/privacy.html#glintz-privacy" class="pf-btn pf-btn-outline" style="border-color:#E5D9C3;">
-          🔒 Privacy Policy &amp; 0% Ads
-        </a>
-        <a href="/en/terms.html#glintz-terms" class="pf-btn pf-btn-outline" style="border-color:#E5D9C3;">
-          📜 Terms &amp; AI Disclaimer
-        </a>
-      </div>
+        <h1>
+          Know what a find is worth.<br>
+          <span>One object or an entire shelf.</span>
+        </h1>
 
-      <div class="gz-screens">
-        <div class="gz-screen-card">
-          <img src="../assets/screenshots/glintz_01_intro.png" alt="Glintz Intro">
-          <div class="gz-screen-cap">✨ Spot Hidden Gems</div>
+        <p class="gz-lead">
+          Snap a photo of a vintage watch, ceramic piece, vinyl record, or a full thrift-store rack. Glintz pairs AI vision with real-world resale prices, hallmark &amp; authenticity checks, a net profit calculator, and a 1-tap listing studio.
+        </p>
+
+        <div class="pf-hero-ctas">
+          <a href="#glintz-contact" class="pf-btn pf-btn-dark" style="background:#103734;border-color:#103734;">Request early access</a>
+          <a href="#screens" class="pf-btn pf-btn-outline">Explore the new UI ↓</a>
         </div>
-        <div class="gz-screen-card">
-          <img src="../assets/screenshots/glintz_02_home.png" alt="Glintz Home">
-          <div class="gz-screen-cap">📸 Scan Item or Full Shelf</div>
-        </div>
-        <div class="gz-screen-card">
-          <img src="../assets/screenshots/glintz_03_scan.png" alt="Glintz Shelf Scan Value">
-          <div class="gz-screen-cap">💎 Value &amp; Safe Buy Price</div>
-        </div>
-        <div class="gz-screen-card">
-          <img src="../assets/screenshots/glintz_04_vault.png" alt="Glintz My Treasures Vault">
-          <div class="gz-screen-cap">🏷️ Treasure Vault &amp; Profit</div>
+
+        <div class="gz-meta-pills">
+          <span class="pf-spec-tag">iOS &amp; Android</span>
+          <span class="pf-spec-tag">NL · FR · EN</span>
+          <span class="pf-spec-tag">Light &amp; Dark Mode</span>
+          <span class="pf-spec-tag">0% Ads · EU Storage</span>
         </div>
       </div>
 
-      <div class="gz-grid-3">
-        <div class="gz-card">
-          <div style="font-size:28px;">📸</div>
-          <h3>Scan Entire Thrift Shelves</h3>
-          <p>Snap a whole ceramic rack or market stall. Glintz filters out everyday clutter and highlights valuable finds — complete with safe buy limits and stamp/authenticity spot-checks.</p>
+      <div class="pf-glintz-stage">
+        <div class="pf-glintz-duo">
+          <div class="pf-device-card">
+            <img id="glintz-screen-left" src="../assets/screenshots/glintz_01_intro.png" alt="Glintz Shelf Radar">
+          </div>
+          <div class="pf-device-card">
+            <img id="glintz-screen-right" src="../assets/screenshots/glintz_06_studio.png" alt="Glintz 1-Tap Listing Studio">
+          </div>
         </div>
-        <div class="gz-card">
-          <div style="font-size:28px;">🏷️</div>
-          <h3>Sell in 1 Tap</h3>
-          <p>Glintz writes your secondhand listing, copies it, and opens your marketplace app right away: Vinted, 2dehands, Marktplaats, eBay, Catawiki, or Discogs.</p>
-        </div>
-        <div class="gz-card">
-          <div style="font-size:28px;">🛡️</div>
-          <h3>Fair &amp; 0% Ads</h3>
-          <p>Start with free scans (topped up every Friday), zero ads, and zero data selling. Encrypted EU storage (Frankfurt) with instant 1-tap account &amp; data deletion.</p>
+        <div class="pf-screen-tabs" aria-label="Switch Glintz screens">
+          <button type="button" class="pf-screen-tab is-active" data-glintz-left="../assets/screenshots/glintz_01_intro.png" data-glintz-right="../assets/screenshots/glintz_06_studio.png">Radar &amp; Studio</button>
+          <button type="button" class="pf-screen-tab" data-glintz-left="../assets/screenshots/glintz_02_home.png" data-glintz-right="../assets/screenshots/glintz_03_scan.png">Scan &amp; Market Prices</button>
+          <button type="button" class="pf-screen-tab" data-glintz-left="../assets/screenshots/glintz_04_winst.png" data-glintz-right="../assets/screenshots/glintz_04_vault.png">Profit Check &amp; Vault</button>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Active Glintz Early Access & Contact Form -->
-      <div id="glintz-contact" style="background:#FFFFFF;border:1.5px solid #E5D9C3;border-radius:28px;padding:36px 34px;text-align:left;max-width:740px;margin:0 auto 48px;box-shadow:0 16px 36px rgba(44,34,30,0.08);">
-        <span style="font-size:11.5px;font-weight:800;color:#C65D3B;text-transform:uppercase;letter-spacing:0.8px;">Glintz Early Access &amp; Questions</span>
-        <h2 style="font-family:'Fraunces',Georgia,serif;font-size:28px;margin:6px 0 8px;color:#103734;">Get early access or ask a question</h2>
-        <p style="font-size:14.5px;color:#5C4E46;margin-bottom:20px;">Leave your email for Glintz launch access or send a question directly to our team (<a href="mailto:info@waie.be" style="color:#C65D3B;font-weight:800;">info@waie.be</a>).</p>
+  <!-- FULL 6-SCREEN GALLERY (NEW UI) -->
+  <section id="screens" class="pf-section">
+    <div class="pf-container">
+      <div class="pf-section-head">
+        <span class="pf-kicker">Redesigned Collector's Bench Interface</span>
+        <h2 class="pf-h2">From first scan to ready-to-publish listing</h2>
+        <p class="pf-lead">
+          Crafted for calm clarity and speed in flea markets and thrift aisles — featuring editorial typography, instant margin math, and full dark-mode support.
+        </p>
+      </div>
+
+      <div class="gz-screens-grid">
+        <div class="gz-screen-item">
+          <img src="../assets/screenshots/glintz_01_intro.png" alt="Glintz Shelf Radar & Value Detection" loading="lazy">
+          <div class="gz-screen-meta">
+            <span class="gz-screen-title">Shelf Radar</span>
+            <span class="gz-screen-num">01 / 06</span>
+          </div>
+        </div>
+
+        <div class="gz-screen-item">
+          <img src="../assets/screenshots/glintz_02_home.png" alt="Glintz Camera & Scan Viewfinder" loading="lazy">
+          <div class="gz-screen-meta">
+            <span class="gz-screen-title">Item &amp; Shelf Scanner</span>
+            <span class="gz-screen-num">02 / 06</span>
+          </div>
+        </div>
+
+        <div class="gz-screen-item">
+          <img src="../assets/screenshots/glintz_03_scan.png" alt="Glintz Market Prices & Resale Value" loading="lazy">
+          <div class="gz-screen-meta">
+            <span class="gz-screen-title">Market Prices &amp; Advice</span>
+            <span class="gz-screen-num">03 / 06</span>
+          </div>
+        </div>
+
+        <div class="gz-screen-item">
+          <img src="../assets/screenshots/glintz_04_winst.png" alt="Glintz Profit Calculator & Hallmark Check" loading="lazy">
+          <div class="gz-screen-meta">
+            <span class="gz-screen-title">Profit Calculator</span>
+            <span class="gz-screen-num">04 / 06</span>
+          </div>
+        </div>
+
+        <div class="gz-screen-item">
+          <img src="../assets/screenshots/glintz_04_vault.png" alt="Glintz Treasure Vault Collection" loading="lazy">
+          <div class="gz-screen-meta">
+            <span class="gz-screen-title">Treasure Vault</span>
+            <span class="gz-screen-num">05 / 06</span>
+          </div>
+        </div>
+
+        <div class="gz-screen-item">
+          <img src="../assets/screenshots/glintz_06_studio.png" alt="Glintz 1-Tap Listing Studio" loading="lazy">
+          <div class="gz-screen-meta">
+            <span class="gz-screen-title">1-Tap Listing Studio</span>
+            <span class="gz-screen-num">06 / 06</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHITECTURAL CAPABILITIES -->
+  <section id="features" class="pf-section pf-section-stone">
+    <div class="pf-container">
+      <div class="pf-section-head">
+        <span class="pf-kicker">Why Glintz</span>
+        <h2 class="pf-h2">Built for collectors, treasure hunters &amp; resellers</h2>
+      </div>
+
+      <div class="pf-arch-grid">
+        <div class="pf-arch-cell">
+          <div>
+            <span class="pf-arch-num">01 / Shelf Radar &amp; Hallmark Check</span>
+            <h3>Scan one piece or an entire rack</h3>
+            <p>Glintz filters out everyday clutter and frames high-potential pieces — complete with safe buy limits and practical tips for maker's marks, signatures, and stamps.</p>
+          </div>
+          <div class="pf-arch-tags">
+            <span class="pf-arch-tag">Multi-item AI</span>
+            <span class="pf-arch-tag">Authenticity cues</span>
+          </div>
+        </div>
+
+        <div class="pf-arch-cell">
+          <div>
+            <span class="pf-arch-num">02 / 1-Tap Listing Studio</span>
+            <h3>Ready to publish everywhere</h3>
+            <p>Generate a clean title, description, and pricing strategy in one tap and jump straight into Vinted, 2dehands, Marktplaats, eBay, Catawiki, or Discogs.</p>
+          </div>
+          <div class="pf-arch-tags">
+            <span class="pf-arch-tag">Vinted &amp; 2dehands</span>
+            <span class="pf-arch-tag">eBay &amp; Catawiki</span>
+          </div>
+        </div>
+
+        <div class="pf-arch-cell">
+          <div>
+            <span class="pf-arch-num">03 / Privacy &amp; Fair Model</span>
+            <h3>0% ads, encrypted EU storage</h3>
+            <p>Start with free scans with zero advertising and zero data selling. Your finds in the Vault are stored securely in Frankfurt (EU) with instant 1-tap deletion.</p>
+          </div>
+          <div class="pf-arch-tags">
+            <span class="pf-arch-tag"><a href="/en/privacy.html#glintz-privacy" style="text-decoration:underline;">Privacy Policy</a></span>
+            <span class="pf-arch-tag"><a href="/en/terms.html#glintz-terms" style="text-decoration:underline;">Terms</a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVE CONTACT & ACCESS FORM -->
+  <section id="glintz-contact" class="pf-section">
+    <div class="pf-container">
+      <div class="pf-intake-wrap">
+        <div>
+          <span class="pf-kicker">Glintz Access &amp; Support</span>
+          <h2 class="pf-h2">Try Glintz or ask a question</h2>
+          <p class="pf-lead">
+            Want access to the latest release of Glintz on Android or iPhone, or have a question for our team? Leave a quick note below.
+          </p>
+          <ul class="pf-intake-points">
+            <li>Available in English, Dutch, and French</li>
+            <li>Direct contact with the creators at WAIE Studio</li>
+            <li>Or email us at <a href="mailto:info@waie.be" style="text-decoration:underline;color:var(--sc-ink);font-weight:600;">info@waie.be</a></li>
+          </ul>
+        </div>
+
         <form class="pf-intake-form" data-waie-contact data-default-type="Glintz Early Access / Question">
           <input type="text" name="website_url" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true">
           <div class="pf-input-row">
             <div>
-              <label class="pf-field-label">Your name</label>
-              <input type="text" name="name" class="pf-input" placeholder="Jane Doe" required>
+              <label class="pf-field-label" for="gz-name">Name</label>
+              <input type="text" id="gz-name" name="name" class="pf-input" placeholder="Your name" required>
             </div>
             <div>
-              <label class="pf-field-label">Email address</label>
-              <input type="email" name="contact" class="pf-input" placeholder="jane@example.com" required>
+              <label class="pf-field-label" for="gz-email">Email address</label>
+              <input type="email" id="gz-email" name="contact" class="pf-input" placeholder="name@example.com" required>
             </div>
           </div>
           <div>
-            <label class="pf-field-label">Message or device (Android / iPhone)</label>
-            <textarea name="idea" class="pf-textarea" style="min-height:84px;" placeholder="I would love to test Glintz on Android / iPhone..." required></textarea>
+            <label class="pf-field-label" for="gz-msg">Message or device (Android / iPhone)</label>
+            <textarea id="gz-msg" name="idea" class="pf-textarea" placeholder="I would love to try Glintz on Android / iPhone..." required></textarea>
           </div>
-          <button type="submit" class="pf-btn pf-btn-dark" style="background:#103734;width:100%;">✉️ Send to info@waie.be</button>
+          <button type="submit" class="pf-btn pf-btn-dark" style="background:#103734;border-color:#103734;width:100%;">Send message</button>
           <div class="pf-intake-result" role="status" aria-live="polite"></div>
         </form>
       </div>
 
-      <div class="gz-platform-banner">
-        <div style="text-align:left;max-width:640px;">
-          <span style="font-size:11.5px;font-weight:800;color:#FCD34D;text-transform:uppercase;letter-spacing:1px;">Built on the WAIE App &amp; Game Platform</span>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:900;margin:6px 0 8px;">Want to build your own smart mobile app or AI tool?</h2>
-          <p style="font-size:14.5px;color:#CBD5E1;">Glintz was created by WAIE. We build custom mobile apps, web platforms, and games affordably for entrepreneurs, SMEs, and creators.</p>
+      <div class="gz-studio-strip" style="margin-top:36px;">
+        <div style="max-width:640px;">
+          <span class="pf-kicker" style="margin-bottom:6px;">Built by WAIE Studio</span>
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;letter-spacing:-0.4px;margin-bottom:6px;">Want to build your own smart mobile app or AI scanner?</h3>
+          <p style="font-size:14.5px;color:var(--sc-muted);">We design and build custom mobile apps, search platforms, and games affordably for entrepreneurs and SMEs.</p>
         </div>
-        <a href="/en/#project-intake" class="pf-btn pf-btn-primary" style="background:#F59E0B;color:#0F172A !important;box-shadow:none;">
-          ✨ Start Your Project with WAIE ➔
-        </a>
+        <a href="/en/#project-intake" class="pf-btn pf-btn-outline">Discuss your project with WAIE →</a>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer class="pf-footer" style="background:#FFFFFF;border-top-color:#E5D9C3;">
+  <footer class="pf-footer">
     <div class="pf-container pf-footer-inner">
-      <span><strong>Glintz</strong> (<code>com.schatzoeker.app</code>) is an official app by <strong>CLOUDY MOON (WAIE)</strong> • VAT <strong>BE 0713.744.509</strong> • D-U-N-S® <strong>371669910</strong></span>
+      <span><strong>Glintz — Treasure Hunter</strong> (<code>com.schatzoeker.app</code>) · Published by <strong>CLOUDY MOON GCV (WAIE)</strong> · VAT BE 0713.744.509 · D-U-N-S® 371669910</span>
       <div class="pf-footer-links">
-        <a href="/en/">WAIE Platform</a>
+        <a href="/en/">WAIE Studio</a>
         <a href="/en/privacy.html#glintz-privacy">Privacy &amp; Data Deletion</a>
         <a href="/en/terms.html#glintz-terms">Terms &amp; AI Disclaimer</a>
         <a href="mailto:info@waie.be">info@waie.be</a>
       </div>
     </div>
   </footer>
+
   <script src="../assets/platform.js"></script>
 </body>
 </html>

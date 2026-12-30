@@ -1,5 +1,5 @@
 /* ==========================================================================
-   WAIE PLATFORM • INTERACTIVE PORTFOLIO FILTER, MOBILE MENU & ACTIVE CONTACT API
+   WAIE STUDIO • MINIMALIST INTERACTIONS, SCREEN SWITCHER & ACTIVE CONTACT API
    ========================================================================== */
 (function () {
   'use strict';
@@ -22,7 +22,7 @@
     });
   }
 
-  // 2. Portfolio Category Filter Tabs
+  // 2. Portfolio Category Filter Segment
   const filterBtns = document.querySelectorAll('[data-pf-filter]');
   const filterItems = document.querySelectorAll('[data-pf-cat]');
   if (filterBtns.length && filterItems.length) {
@@ -44,15 +44,36 @@
     });
   }
 
-  // 3. Quick "Build something like this" pre-fill buttons
+  // 3. Glintz Interactive Screen Switcher (smooth cross-fade of new UI layouts)
+  const screenTabs = document.querySelectorAll('[data-glintz-left]');
+  const imgLeft = document.getElementById('glintz-screen-left');
+  const imgRight = document.getElementById('glintz-screen-right');
+  if (screenTabs.length && imgLeft && imgRight) {
+    screenTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        screenTabs.forEach(function (t) { t.classList.remove('is-active'); });
+        tab.classList.add('is-active');
+        const nextLeft = tab.getAttribute('data-glintz-left');
+        const nextRight = tab.getAttribute('data-glintz-right');
+        imgLeft.style.opacity = '0.35';
+        imgRight.style.opacity = '0.35';
+        setTimeout(function () {
+          if (nextLeft) imgLeft.src = nextLeft;
+          if (nextRight) imgRight.src = nextRight;
+          imgLeft.style.opacity = '1';
+          imgRight.style.opacity = '1';
+        }, 120);
+      });
+    });
+  }
+
+  // 4. Quick "Build something similar" pre-fill triggers
   document.querySelectorAll('[data-pf-prefill]').forEach(function (trigger) {
     trigger.addEventListener('click', function () {
       const cat = trigger.getAttribute('data-pf-prefill');
       const note = trigger.getAttribute('data-pf-note') || '';
       const chip = document.querySelector('[data-chip-group="type"] [data-chip-val="' + cat + '"]');
-      if (chip) {
-        chip.click();
-      }
+      if (chip) chip.click();
       const textarea = document.getElementById('pf-idea-input');
       if (textarea && note && !textarea.value.trim()) {
         textarea.value = note;
@@ -60,7 +81,7 @@
     });
   });
 
-  // 4. Interactive Project Intake Chip Groups
+  // 5. Project Intake Chip Selectors
   document.querySelectorAll('[data-chip-group]').forEach(function (group) {
     const multi = group.getAttribute('data-chip-multi') === 'true';
     group.querySelectorAll('.pf-choice-chip').forEach(function (chip) {
@@ -88,7 +109,7 @@
     return vals.join(', ');
   }
 
-  // 5. Active API Contact Form Submission -> POST /api/contact -> info@waie.be
+  // 6. Active Contact Form Submission -> POST /api/contact -> info@waie.be
   const forms = document.querySelectorAll('#pf-intake-form, [data-waie-contact]');
   forms.forEach(function (form) {
     form.addEventListener('submit', async function (e) {
@@ -111,13 +132,13 @@
       const projectType = form.getAttribute('data-default-type') ||
         getSelectedChips(form, 'type') ||
         (isEN ? 'Project Inquiry' : 'Projectaanvraag');
-      const audience = getSelectedChips(form, 'audience') || (isEN ? 'Direct form' : 'Direct formulier');
+      const audience = getSelectedChips(form, 'audience') || (isEN ? 'Website inquiry' : 'Website-aanvraag');
       const platforms = getSelectedChips(form, 'platform') || 'iOS, Android & Web';
 
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.style.opacity = '0.75';
-        submitBtn.innerHTML = isEN ? '⏳ Sending message...' : '⏳ Bezig met versturen...';
+        submitBtn.style.opacity = '0.7';
+        submitBtn.innerHTML = isEN ? 'Sending...' : 'Versturen...';
       }
 
       if (resultBox) {
@@ -154,8 +175,8 @@
           if (resultBox) {
             resultBox.classList.add('is-visible');
             resultBox.innerHTML = isEN
-              ? '<strong>✅ Message sent to info@waie.be!</strong> Thank you, ' + name.replace(/</g, '&lt;') + '. We have received your inquiry and will get back to you within 24 hours on business days.'
-              : '<strong>✅ Bericht verstuurd naar info@waie.be!</strong> Bedankt, ' + name.replace(/</g, '&lt;') + '. We hebben je aanvraag goed ontvangen en reageren gewoonlijk binnen 24 uur op werkdagen.';
+              ? '<strong>Received — sent to info@waie.be.</strong> Thank you, ' + name.replace(/</g, '&lt;') + '. We usually reply within 24 hours on business days.'
+              : '<strong>Ontvangen — verstuurd naar info@waie.be.</strong> Bedankt, ' + name.replace(/</g, '&lt;') + '. We reageren gewoonlijk binnen 24 uur op werkdagen.';
           }
           if (nameEl) nameEl.value = '';
           if (contactEl) contactEl.value = '';
@@ -169,8 +190,6 @@
           (isEN ? 'Name: ' : 'Naam: ') + name,
           'Contact: ' + contact,
           'Type: ' + projectType,
-          (isEN ? 'Audience: ' : 'Doelgroep: ') + audience,
-          (isEN ? 'Platforms: ' : 'Platformen: ') + platforms,
           '',
           idea
         ].join('\n');
@@ -182,8 +201,8 @@
           resultBox.style.borderColor = '#F59E0B';
           resultBox.style.color = '#78350F';
           resultBox.innerHTML = isEN
-            ? '<strong>⚠️ Direct delivery could not complete right now.</strong> Click here to send your pre-filled message directly to <a href="' + mailtoUrl + '" style="text-decoration:underline;font-weight:800;">info@waie.be</a>.'
-            : '<strong>⚠️ Direct verzenden kon nu niet worden afgerond.</strong> Klik hier om je ingevulde bericht meteen te versturen naar <a href="' + mailtoUrl + '" style="text-decoration:underline;font-weight:800;">info@waie.be</a>.';
+            ? 'Could not complete direct send. <a href="' + mailtoUrl + '" style="text-decoration:underline;font-weight:700;">Click here to email info@waie.be directly</a>.'
+            : 'Direct verzenden lukte net niet. <a href="' + mailtoUrl + '" style="text-decoration:underline;font-weight:700;">Klik hier om direct naar info@waie.be te mailen</a>.';
         }
       } finally {
         if (submitBtn) {
