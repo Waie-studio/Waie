@@ -310,6 +310,49 @@ a {
   gap: 12px;
 }
 
+/* AI-BUILT 3-PILLAR ARCHITECTURAL STRIP IN HERO */
+.pf-ai-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--sc-line);
+  border-bottom: 1px solid var(--sc-line);
+  margin-top: 38px;
+  padding: 20px 0;
+  gap: 24px;
+}
+
+.pf-ai-pillar {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pf-ai-pillar strong {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--sc-ink);
+  letter-spacing: -0.2px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.pf-ai-pillar strong::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--sc-ink);
+  flex-shrink: 0;
+}
+
+.pf-ai-pillar span {
+  font-size: 13px;
+  color: var(--sc-muted);
+  line-height: 1.55;
+}
+
 /* HERO 3-PRODUCT BENTO INDEX STRIP */
 .pf-bento-trio {
   display: grid;
@@ -771,6 +814,19 @@ a {
   overflow: hidden;
 }
 
+.pf-arch-grid-2x2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.pf-arch-grid-2x2 .pf-arch-cell:nth-child(2n) {
+  border-right: none;
+}
+
+.pf-arch-grid-2x2 .pf-arch-cell:nth-child(1),
+.pf-arch-grid-2x2 .pf-arch-cell:nth-child(2) {
+  border-bottom: 1px solid var(--sc-line);
+}
+
 .pf-arch-cell {
   padding: 36px 32px;
   border-right: 1px solid var(--sc-line);
@@ -1083,9 +1139,16 @@ a {
    RESPONSIVE BREAKPOINTS (TABLET & MOBILE)
    ========================================================================== */
 @media (max-width: 1024px) {
+  .pf-ai-pillars,
   .pf-bento-trio,
-  .pf-arch-grid {
+  .pf-arch-grid,
+  .pf-arch-grid-2x2 {
     grid-template-columns: 1fr;
+  }
+
+  .pf-ai-pillars {
+    gap: 16px;
+    margin-top: 28px;
   }
 
   .pf-arch-cell {
