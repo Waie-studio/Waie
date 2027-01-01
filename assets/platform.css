@@ -827,6 +827,193 @@ a {
   border-bottom: 1px solid var(--sc-line);
 }
 
+.pf-arch-grid-3x2 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.pf-arch-grid-3x2 .pf-arch-cell:nth-child(3n) {
+  border-right: none;
+}
+
+.pf-arch-grid-3x2 .pf-arch-cell:nth-child(-n+3) {
+  border-bottom: 1px solid var(--sc-line);
+}
+
+/* BREADCRUMB BAR FOR SUBPAGES */
+.pf-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--sc-subtle);
+  margin-bottom: 24px;
+}
+
+.pf-breadcrumb a {
+  color: var(--sc-muted);
+  transition: color 0.16s ease;
+}
+
+.pf-breadcrumb a:hover {
+  color: var(--sc-ink);
+}
+
+/* SIDE-BY-SIDE COMPARISON (TRADITIONAL AGENCY VS WAIE AI DESIGN) */
+.pf-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.pf-compare-card {
+  background: var(--sc-stone);
+  border: 1px solid var(--sc-line);
+  border-radius: var(--sc-radius-xl);
+  padding: 36px 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pf-compare-card.is-waie {
+  background: #FFFFFF;
+  border-color: var(--sc-ink);
+  box-shadow: var(--sc-shadow-card);
+}
+
+.pf-compare-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--sc-line);
+}
+
+.pf-compare-head h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  color: var(--sc-ink);
+}
+
+.pf-compare-badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--sc-bg);
+  border: 1px solid var(--sc-line-strong);
+  color: var(--sc-muted);
+  white-space: nowrap;
+}
+
+.pf-compare-card.is-waie .pf-compare-badge {
+  background: var(--sc-ink);
+  border-color: var(--sc-ink);
+  color: #FFFFFF;
+}
+
+.pf-compare-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pf-compare-list li {
+  font-size: 14.5px;
+  color: var(--sc-muted);
+  line-height: 1.55;
+  padding-left: 20px;
+  position: relative;
+}
+
+.pf-compare-list li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  color: var(--sc-subtle);
+  font-weight: 700;
+}
+
+.pf-compare-card.is-waie .pf-compare-list li {
+  color: var(--sc-ink-soft);
+}
+
+.pf-compare-card.is-waie .pf-compare-list li::before {
+  content: "✓";
+  color: #059669;
+}
+
+/* CLEAN HAIRLINE FAQ ACCORDION */
+.pf-faq-list {
+  border: 1px solid var(--sc-line);
+  border-radius: var(--sc-radius-xl);
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.pf-faq-item {
+  border-bottom: 1px solid var(--sc-line);
+}
+
+.pf-faq-item:last-child {
+  border-bottom: none;
+}
+
+.pf-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 22px 28px;
+  font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  font-size: 16.5px;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+  color: var(--sc-ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  transition: background 0.16s ease;
+}
+
+.pf-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.pf-faq-item summary:hover {
+  background: var(--sc-stone);
+}
+
+.pf-faq-item summary::after {
+  content: "+";
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--sc-subtle);
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.pf-faq-item[open] summary::after {
+  content: "×";
+  color: var(--sc-ink);
+}
+
+.pf-faq-answer {
+  padding: 0 28px 24px;
+  font-size: 14.5px;
+  color: var(--sc-muted);
+  line-height: 1.72;
+  max-width: 780px;
+}
+
 .pf-arch-cell {
   padding: 36px 32px;
   border-right: 1px solid var(--sc-line);
@@ -1142,8 +1329,13 @@ a {
   .pf-ai-pillars,
   .pf-bento-trio,
   .pf-arch-grid,
-  .pf-arch-grid-2x2 {
+  .pf-arch-grid-2x2,
+  .pf-arch-grid-3x2 {
     grid-template-columns: 1fr;
+  }
+
+  .pf-arch-grid-3x2 .pf-arch-cell:nth-child(-n+3) {
+    border-bottom: 1px solid var(--sc-line);
   }
 
   .pf-ai-pillars {
@@ -1214,8 +1406,23 @@ a {
   .pf-project-card,
   .pf-intake-wrap,
   .pf-company-card,
-  .pf-process-steps {
+  .pf-process-steps,
+  .pf-compare-grid {
     grid-template-columns: 1fr;
+  }
+
+  .pf-compare-card {
+    padding: 26px 22px;
+  }
+
+  .pf-faq-item summary {
+    padding: 18px 20px;
+    font-size: 15.5px;
+  }
+
+  .pf-faq-answer {
+    padding: 0 20px 20px;
+    font-size: 14px;
   }
 
   .pf-project-card,

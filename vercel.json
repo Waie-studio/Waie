@@ -24,17 +24,71 @@
   ],
   "redirects": [
     {
+      "source": "/ai-design",
+      "destination": "/ai-design.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/ai-design",
+      "destination": "/en/ai-design.html",
+      "permanent": true
+    },
+    {
       "source": "/glintz",
       "destination": "/glintz.html",
-      "permanent": false
+      "permanent": true
+    },
+    {
+      "source": "/en/glintz",
+      "destination": "/en/glintz.html",
+      "permanent": true
+    },
+    {
+      "source": "/kromatik",
+      "destination": "/kromatik.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/kromatik",
+      "destination": "/en/kromatik.html",
+      "permanent": true
     },
     {
       "source": "/schatzoeker",
       "destination": "/glintz.html",
       "permanent": true
+    },
+    {
+      "source": "/schatzoeker.html",
+      "destination": "/glintz.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/schatzoeker.html",
+      "destination": "/en/glintz.html",
+      "permanent": true
+    },
+    {
+      "source": "/schatzoeker/privacy.html",
+      "destination": "/glintz/privacy.html",
+      "permanent": true
+    },
+    {
+      "source": "/schatzoeker/voorwaarden.html",
+      "destination": "/glintz/voorwaarden.html",
+      "permanent": true
     }
   ],
   "headers": [
+    {
+      "source": "/assets/(.*)\\.(png|jpg|jpeg|svg|webp|ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
     {
       "source": "/assets/(.*)\\.apk",
       "headers": [
@@ -45,6 +99,15 @@
         {
           "key": "Content-Disposition",
           "value": "attachment"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
         }
       ]
     }

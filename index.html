@@ -3,41 +3,157 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WAIE — AI-Gedreven App-, Platform- &amp; Game-Studio</title>
-  <meta name="description" content="WAIE (CLOUDY MOON GCV, D-U-N-S 371669910) ontwerpt met aandacht en bouwt met AI — van eigen producten zoals Glintz, Dé Veilingzoekmachine en Kromatik tot verrassend haalbare apps, platformen en games op maat.">
+  <title>WAIE — AI Design Studio &amp; AI-Gedreven Apps, Platformen &amp; Games</title>
+  <meta name="description" content="WAIE is een Belgische AI design- en ontwikkelstudio. Wij ontwerpen en bouwen AI-gedreven apps, webdesign, platformen en games — snel, verfijnd en haalbaar.">
   <link rel="canonical" href="https://waie.be/">
   <link rel="alternate" hreflang="nl" href="https://waie.be/">
   <link rel="alternate" hreflang="en" href="https://waie.be/en/">
   <link rel="alternate" hreflang="x-default" href="https://waie.be/">
   <link rel="icon" type="image/svg+xml" href="assets/waie_flat_symbol.svg">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WAIE Studio">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://waie.be/">
-  <meta property="og:title" content="WAIE — Ontworpen met aandacht, gebouwd met AI.">
-  <meta property="og:description" content="Waar elk digitaal idee haalbaar wordt. Ontdek Glintz, Dé Veilingzoekmachine en Kromatik — of bespreek vrijblijvend jouw eigen concept.">
-  <meta property="og:image" content="https://waie.be/assets/glintz_feature.png">
+  <meta property="og:title" content="WAIE — AI Design Studio. Ontworpen met aandacht, gebouwd met AI.">
+  <meta property="og:description" content="Waar elk digitaal idee haalbaar wordt. AI design, mobiele apps, zoekplatformen en games — ontdek Glintz, Dé Veilingzoekmachine en Kromatik.">
+  <meta property="og:image" content="https://waie.be/assets/waie_og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WAIE — AI Design &amp; App Studio in België">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WAIE — AI Design Studio &amp; AI-Gedreven Apps, Platformen &amp; Games">
+  <meta name="twitter:description" content="Belgische AI design- en ontwikkelstudio voor apps, webdesign, platformen en games — snel, verfijnd en haalbaar.">
+  <meta name="twitter:image" content="https://waie.be/assets/waie_og.png">
+  <meta name="twitter:image:alt" content="WAIE — AI Design &amp; App Studio in België">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "CLOUDY MOON",
-    "legalName": "CLOUDY MOON GCV",
-    "alternateName": "WAIE Studio",
-    "duns": "371669910",
-    "vatID": "BE0713744509",
-    "url": "https://www.cloudymoon.be",
-    "sameAs": ["https://cloudymoon.be", "https://waie.be", "https://www.veilingzoekmachine.be"],
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Rode Kruislaan 11",
-      "addressLocality": "Haaltert",
-      "postalCode": "9450",
-      "addressCountry": "BE"
-    },
-    "email": "info@waie.be",
-    "telephone": "+32486118398"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://waie.be/#organization",
+        "name": "CLOUDY MOON",
+        "legalName": "CLOUDY MOON GCV",
+        "alternateName": "WAIE Studio",
+        "duns": "371669910",
+        "vatID": "BE0713744509",
+        "url": "https://waie.be",
+        "logo": "https://waie.be/assets/waie_logo.png",
+        "sameAs": [
+          "https://www.cloudymoon.be",
+          "https://cloudymoon.be",
+          "https://waie.be",
+          "https://www.veilingzoekmachine.be"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rode Kruislaan 11",
+          "addressLocality": "Haaltert",
+          "postalCode": "9450",
+          "addressCountry": "BE"
+        },
+        "email": "info@waie.be",
+        "telephone": "+32486118398"
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://waie.be/#service",
+        "name": "WAIE — AI Design & App Studio",
+        "url": "https://waie.be/",
+        "image": "https://waie.be/assets/waie_og.png",
+        "parentOrganization": { "@id": "https://waie.be/#organization" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rode Kruislaan 11",
+          "addressLocality": "Haaltert",
+          "postalCode": "9450",
+          "addressCountry": "BE"
+        },
+        "email": "info@waie.be",
+        "telephone": "+32486118398",
+        "areaServed": ["Belgium", "Netherlands", "European Union"],
+        "serviceType": [
+          "AI Design",
+          "UI/UX Design",
+          "AI Webdesign",
+          "Mobile App Development",
+          "Web Platform Development",
+          "Game Development"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "AI Design & Ontwikkeldiensten",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "AI Design & UI/UX Productontwerp" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "AI Webdesign & Interactieve Prototypes" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "iOS- & Android-Apps op Maat" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Dataplatformen, Zoekmachines & Games" }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://waie.be/#website",
+        "name": "WAIE Studio",
+        "url": "https://waie.be/",
+        "publisher": { "@id": "https://waie.be/#organization" },
+        "inLanguage": ["nl-BE", "en"]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://waie.be/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Wat doet WAIE precies als AI design studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WAIE ontwerpt en bouwt mobiele apps, websites, zoekplatformen, slimme AI-tools en games. We combineren menselijk oog voor rust en UI/UX-design met moderne AI-workflows zodat ideeën sneller en betaalbaarder tot leven komen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hoe snel kan een eerste prototype of ontwerp live staan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dankzij onze AI-gedreven bouwstraat zetten we een idee vaak al binnen enkele dagen om naar een echt klikbaar prototype in code, zodat je vlot kunt testen en bijsturen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Zijn apps en webdesign op maat haalbaar voor KMO's en zelfstandigen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Doordat ontwerp, frontend en AI-koppelingen in één vlotte stroom worden ontwikkeld, dalen de doorlooptijden en kosten aanzienlijk vergeleken met klassieke trajecten."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Waar is WAIE gevestigd en voor welke regio werken jullie?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WAIE is de studio van CLOUDY MOON GCV (D-U-N-S 371669910), gevestigd in Haaltert, België. Wij werken voor ondernemers en makers in Vlaanderen, België, Nederland en heel Europa."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <link rel="stylesheet" href="assets/interactive.css">
@@ -56,6 +172,7 @@
 
       <nav class="pf-nav-links" id="pf-nav-links">
         <a href="#projecten">Projecten</a>
+        <a href="/ai-design.html">AI Design</a>
         <a href="#maatwerk">AI-Maatwerk</a>
         <a href="#werkwijze">Werkwijze</a>
         <a href="#organisatie">Studio</a>
@@ -77,7 +194,7 @@
       <div class="pf-hero-top">
         <div class="pf-eyebrow">
           <span class="pf-dot-live"></span>
-          <span>WAIE Studio · België · AI-Gedreven Apps, Platformen &amp; Games</span>
+          <span>WAIE Studio · België · AI Design, Apps, Platformen &amp; Games</span>
         </div>
         <h1>
           Ontworpen met aandacht, gebouwd met AI.<br>
@@ -94,8 +211,8 @@
 
         <div class="pf-ai-pillars">
           <div class="pf-ai-pillar">
-            <strong>AI-gedreven vakmanschap</strong>
-            <span>Slimme AI-workflows gecombineerd met een menselijk oog voor rust, design en detail.</span>
+            <strong>AI Design &amp; vakmanschap</strong>
+            <span>Slimme AI-workflows gecombineerd met een menselijk oog voor rust, UI/UX-design en detail.</span>
           </div>
           <div class="pf-ai-pillar">
             <strong>Ruimte voor elk idee</strong>
@@ -361,11 +478,14 @@
   <section id="maatwerk" class="pf-section">
     <div class="pf-container">
       <div class="pf-section-head">
-        <span class="pf-kicker">AI-Native Ontwikkeling</span>
+        <span class="pf-kicker">AI Design &amp; Ontwikkeling</span>
         <h2 class="pf-h2">Meer ruimte voor ideeën, minder technische grenzen</h2>
         <p class="pf-lead">
-          Klassieke softwaretrajecten lopen vaak vast op doorlooptijd, complexiteit of budget. Door van de eerste schets tot de livegang met moderne AI-systemen te bouwen, schuiven die grenzen ver op — en wordt vrijwel elk digitaal concept bespreekbaar én betaalbaar.
+          Klassieke softwaretrajecten lopen vaak vast op doorlooptijd, complexiteit of budget. Door van het eerste AI design en UI/UX-ontwerp tot de livegang met moderne AI-systemen te bouwen, schuiven die grenzen ver op — en wordt vrijwel elk digitaal concept bespreekbaar én betaalbaar.
         </p>
+        <div style="margin-top:20px;">
+          <a href="/ai-design.html" class="pf-btn pf-btn-outline pf-btn-sm">Ontdek onze AI Design aanpak →</a>
+        </div>
       </div>
 
       <div class="pf-arch-grid pf-arch-grid-2x2">
@@ -472,6 +592,7 @@
             <label class="pf-field-label">Waar denk je aan?</label>
             <div class="pf-chip-group" data-chip-group="type">
               <button type="button" class="pf-choice-chip is-selected" data-chip-val="app">Mobiele App</button>
+              <button type="button" class="pf-choice-chip" data-chip-val="ai-design">AI Design &amp; UI/UX</button>
               <button type="button" class="pf-choice-chip" data-chip-val="web">Webplatform</button>
               <button type="button" class="pf-choice-chip" data-chip-val="ai">AI-Toepassing</button>
               <button type="button" class="pf-choice-chip" data-chip-val="game">Game</button>
@@ -501,6 +622,43 @@
 
           <div id="pf-intake-result" class="pf-intake-result" role="status" aria-live="polite"></div>
         </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4b. VEELGESTELDE VRAGEN -->
+  <section id="faq" class="pf-section" style="padding-top:16px;">
+    <div class="pf-container">
+      <div class="pf-section-head">
+        <span class="pf-kicker">Veelgestelde vragen</span>
+        <h2 class="pf-h2">Kort antwoord op de belangrijkste vragen</h2>
+      </div>
+
+      <div class="pf-faq-list">
+        <details class="pf-faq-item">
+          <summary>Wat doet WAIE precies als AI design studio?</summary>
+          <div class="pf-faq-answer">
+            WAIE ontwerpt en bouwt mobiele apps, websites, zoekplatformen, slimme AI-tools en games. We combineren menselijk oog voor rust en UI/UX-design met moderne AI-workflows zodat ideeën sneller en betaalbaarder tot leven komen.
+          </div>
+        </details>
+        <details class="pf-faq-item">
+          <summary>Hoe snel kan een eerste prototype of ontwerp live staan?</summary>
+          <div class="pf-faq-answer">
+            Dankzij onze AI-gedreven bouwstraat zetten we een idee vaak al binnen enkele dagen om naar een echt klikbaar prototype in code, zodat je vlot kunt testen en bijsturen.
+          </div>
+        </details>
+        <details class="pf-faq-item">
+          <summary>Zijn apps en webdesign op maat haalbaar voor KMO's en zelfstandigen?</summary>
+          <div class="pf-faq-answer">
+            Ja. Doordat ontwerp, frontend en AI-koppelingen in één vlotte stroom worden ontwikkeld, dalen de doorlooptijden en kosten aanzienlijk vergeleken met klassieke trajecten.
+          </div>
+        </details>
+        <details class="pf-faq-item">
+          <summary>Waar is WAIE gevestigd en voor welke regio werken jullie?</summary>
+          <div class="pf-faq-answer">
+            WAIE is de studio van CLOUDY MOON GCV (D-U-N-S 371669910), gevestigd in Haaltert, België. Wij werken voor ondernemers en makers in Vlaanderen, België, Nederland en heel Europa.
+          </div>
+        </details>
       </div>
     </div>
   </section>
@@ -546,6 +704,7 @@
         <span>© 2027 CLOUDY MOON GCV · D-U-N-S® 371669910 · BTW BE 0713.744.509 · Haaltert, België</span>
       </div>
       <div class="pf-footer-links">
+        <a href="/ai-design.html">AI Design</a>
         <a href="/glintz.html">Glintz</a>
         <a href="https://www.veilingzoekmachine.be" target="_blank" rel="noopener">Dé Veilingzoekmachine</a>
         <a href="/kromatik.html">Kromatik</a>
