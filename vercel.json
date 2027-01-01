@@ -34,6 +34,26 @@
       "permanent": true
     },
     {
+      "source": "/apps-op-maat",
+      "destination": "/apps-op-maat.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/custom-apps",
+      "destination": "/en/custom-apps.html",
+      "permanent": true
+    },
+    {
+      "source": "/ai-automatisatie",
+      "destination": "/ai-automatisatie.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/ai-automation",
+      "destination": "/en/ai-automation.html",
+      "permanent": true
+    },
+    {
       "source": "/glintz",
       "destination": "/glintz.html",
       "permanent": true

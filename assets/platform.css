@@ -1067,6 +1067,22 @@ a {
   border-radius: 999px;
 }
 
+.pf-cell-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--sc-ink);
+  margin-top: 14px;
+  transition: opacity 0.16s ease;
+}
+
+.pf-cell-link:hover {
+  opacity: 0.72;
+  text-decoration: underline;
+}
+
 /* QUIET AFFORDABILITY & 3-STEP STRIP */
 .pf-process-strip {
   margin-top: 24px;
