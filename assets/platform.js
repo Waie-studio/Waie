@@ -172,6 +172,16 @@
         const data = await response.json().catch(function () { return {}; });
 
         if (response.ok && data.ok) {
+          if (typeof window.va === 'function') {
+            window.va('event', {
+              name: 'contact_submitted',
+              data: {
+                type: projectType,
+                page: window.location.pathname,
+                lang: isEN ? 'en' : 'nl'
+              }
+            });
+          }
           if (resultBox) {
             resultBox.classList.add('is-visible');
             resultBox.innerHTML = isEN
